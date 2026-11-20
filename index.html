@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수천상사 | 산업 자재 소싱·보관·공급 파트너</title>
+<meta name="description" content="수천상사는 포장자재와 산업용 부품을 소싱하고 보관해, 필요한 곳에 필요한 때 공급하는 B2B 유통 파트너입니다.">
+<meta property="og:title" content="수천상사 Sucheon Trading Co.">
+<meta property="og:description" content="산업 자재 소싱 · 보관 · 공급 파트너">
+<meta property="og:image" content="assets/og.png">
+<meta name="theme-color" content="#050E1C">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --night:#050E1C; --deep:#0A1F3D; --navy:#0B3A66;
+  --cobalt:#2F6BFF; --cyan:#62D2FF;
+  --ice:#F3F6FA; --white:#FFFFFF;
+  --ink:#0B1424; --steel:#4E5A6B; --mist:#93A3BA;
+  --line-l:#DCE3EC; --line-d:rgba(255,255,255,.12);
+  --wrap:1320px; --g:40px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+header.solid{background:rgba(5,14,28,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line-d)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:80px;color:var(--white)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:28px;height:28px}
+.logo b{font-size:19px;font-weight:700;letter-spacing:.04em}
+.logo span{font-size:12px;color:var(--mist);letter-spacing:.06em}
+nav ul{display:flex;align-items:center;gap:40px;list-style:none;font-size:15px;font-weight:500}
+nav a{text-decoration:none;opacity:.82;transition:opacity .2s}
+nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .3s var(--ease),background .3s,box-shadow .3s}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn.primary{background:var(--cobalt);color:var(--white);box-shadow:0 10px 30px -10px rgba(47,107,255,.8)}
+.btn.primary:hover{background:#4A7FFF}
+.btn.line{border:1px solid rgba(255,255,255,.35);color:var(--white)}
+.btn.line:hover{background:rgba(255,255,255,.08)}
+nav .btn{min-height:42px;padding:0 20px;opacity:1}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 78% 40%,#0E2C5A 0%,#081A36 38%,var(--night) 72%);color:var(--white);display:flex;align-items:center}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,14,28,.96) 0%,rgba(5,14,28,.8) 34%,rgba(5,14,28,.25) 56%,rgba(5,14,28,0) 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:120px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--cyan);margin-bottom:28px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(98,210,255,.7);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(98,210,255,0)}100%{box-shadow:0 0 0 0 rgba(98,210,255,0)}}
+.hero h1{font-size:clamp(44px,6.2vw,92px);line-height:1.06;font-weight:750;letter-spacing:-.035em;max-width:11em}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:block}
+.grad{background:linear-gradient(92deg,#FFFFFF 0%,#BFD6FF 45%,var(--cyan) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{margin-top:32px;font-size:clamp(17px,1.4vw,20px);line-height:1.7;color:rgba(234,241,251,.78);max-width:31em}
+.actions{display:flex;gap:14px;margin-top:44px;flex-wrap:wrap}
+.scrollcue{position:absolute;z-index:2;left:50%;bottom:32px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(255,255,255,.4);border-radius:14px}
+.scrollcue::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:var(--white);animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* marquee */
+.marquee{background:var(--night);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;color:rgba(255,255,255,.88)}
+.track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.track span{display:inline-flex;align-items:center;gap:40px;padding:26px 20px 26px 0;font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.track span::after{content:"";width:10px;height:10px;border:2px solid var(--cobalt);border-radius:50%}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:150px 0;position:relative}
+.light{background:var(--ice);color:var(--ink)}
+.white{background:var(--white);color:var(--ink)}
+.dark{background:var(--night);color:var(--white)}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600;color:var(--cobalt);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.dark .eyebrow{color:var(--cyan)}
+h2{font-size:clamp(34px,4vw,60px);line-height:1.12;font-weight:750;letter-spacing:-.03em}
+.lead{font-size:clamp(17px,1.35vw,20px);color:var(--steel);max-width:34em;margin-top:24px}
+.dark .lead{color:rgba(234,241,251,.7)}
+
+/* about: statement + pillars */
+.statement{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--g);align-items:end;margin-bottom:96px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pillar{position:relative;background:var(--white);border:1px solid var(--line-l);border-radius:28px;padding:40px 36px 44px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.pillar:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(11,58,102,.35)}
+.pillar .art{height:180px;margin:-8px -8px 28px;border-radius:20px;background:linear-gradient(160deg,#0B2550,#071733);position:relative;overflow:hidden}
+.pillar .art svg{position:absolute;inset:0;width:100%;height:100%}
+.pillar h3{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.pillar p{color:var(--steel)}
+
+/* svg art motion */
+.spin{transform-origin:center;transform-box:fill-box;animation:spin 18s linear infinite}
+.spin.rev{animation-direction:reverse;animation-duration:26s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.bob{animation:bob 3.2s ease-in-out infinite}
+.bob.d2{animation-delay:-1s}.bob.d3{animation-delay:-2s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.drive{animation:drive 6s var(--ease) infinite}
+@keyframes drive{0%{transform:translateX(-40px);opacity:0}15%,80%{opacity:1}100%{transform:translateX(60px);opacity:0}}
+
+/* categories */
+.cats{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+.cats .sticky{position:sticky;top:130px}
+.cats h2{font-size:clamp(32px,3.2vw,48px)}
+.catlist{list-style:none;border-top:1px solid var(--line-d)}
+.catlist li{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:24px;align-items:center;padding:40px 0;border-bottom:1px solid var(--line-d);transition:padding .5s var(--ease)}
+.catlist li:hover{padding-left:12px}
+.catlist .ico{width:72px;height:72px;border-radius:20px;background:linear-gradient(145deg,rgba(47,107,255,.25),rgba(98,210,255,.08));border:1px solid rgba(98,210,255,.25);display:grid;place-items:center}
+.catlist .ico svg{width:38px;height:38px;stroke:var(--cyan);fill:none;stroke-width:1.5}
+.catlist h3{font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.02em}
+.catlist p{color:rgba(234,241,251,.66);margin-top:6px;font-size:16px}
+.catlist .tag{font-size:13px;color:var(--mist);border:1px solid var(--line-d);border-radius:999px;padding:6px 14px;white-space:nowrap}
+
+/* why: big numbers that are words */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:80px;border-top:1px solid var(--line-l)}
+.why div{padding:40px 36px 0 0}
+.why div+div{padding-left:36px;border-left:1px solid var(--line-l)}
+.why b{display:block;font-size:clamp(28px,2.6vw,40px);font-weight:750;letter-spacing:-.03em;background:linear-gradient(90deg,var(--navy),var(--cobalt));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
+.why p{color:var(--steel)}
+
+/* process with scroll progress */
+.proc{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:88px}
+.rail{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--line-l)}
+.rail i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--cobalt),var(--cyan));transition:width .2s linear}
+.step{position:relative;padding-top:84px}
+.step .dot{position:absolute;top:0;left:0;width:56px;height:56px;border-radius:50%;background:var(--white);border:2px solid var(--line-l);display:grid;place-items:center;font-weight:700;color:var(--mist);transition:all .5s var(--ease)}
+.step.on .dot{border-color:var(--cobalt);background:var(--cobalt);color:var(--white);box-shadow:0 0 0 8px rgba(47,107,255,.12)}
+.step h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.step p{color:var(--steel);font-size:16px}
+
+/* cta band */
+.cta{position:relative;overflow:hidden;border-radius:36px;padding:96px 72px;background:linear-gradient(120deg,#0A2A5E,#1E4FD8 55%,#3AA8F0);color:var(--white);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.cta::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-200px;border-radius:50%;border:70px solid rgba(255,255,255,.08);animation:spin 40s linear infinite}
+.cta::after{content:"";position:absolute;width:240px;height:240px;right:220px;bottom:-140px;border-radius:50%;border:34px solid rgba(255,255,255,.07)}
+.cta h2{position:relative;z-index:1}
+.cta .btn{position:relative;z-index:1;background:var(--white);color:var(--navy)}
+.cta .btn:hover{transform:translateY(-2px)}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;margin-top:0}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.person{border:1px solid var(--line-d);border-radius:24px;padding:36px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,0));transition:border-color .4s}
+.person:hover{border-color:rgba(98,210,255,.45)}
+.person .role{font-size:14px;color:var(--cyan)}
+.person h3{font-size:30px;font-weight:700;margin:4px 0 28px;letter-spacing:-.02em}
+.person a{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;padding:8px 0;color:rgba(255,255,255,.9)}
+.person a svg{width:18px;height:18px;stroke:var(--mist);fill:none;stroke-width:1.6;flex:none}
+.person a:hover{color:var(--white)}
+.addr{grid-column:1/-1;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:72px;padding-top:32px;border-top:1px solid var(--line-d);color:rgba(234,241,251,.75)}
+.addr b{color:var(--white);font-weight:600;margin-right:10px}
+
+footer{background:var(--night);color:rgba(234,241,251,.5);font-size:14px;border-top:1px solid var(--line-d)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:32px;padding-bottom:32px;flex-wrap:wrap}
+footer .logo{color:var(--white)}
+
+/* reveal (headings + blocks), one consistent move */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.hero .line span{transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.loaded .hero .line span{transform:none}
+.loaded .hero .line:nth-child(2) span{transition-delay:.12s}
+.hero .fade{opacity:0;transform:translateY(16px);transition:opacity 1s var(--ease) .45s,transform 1s var(--ease) .45s}
+.loaded .hero .fade{opacity:1;transform:none}
+
+
+/* inquiry dialog */
+dialog.inq{border:0;padding:0;margin:auto;width:min(640px,calc(100% - 32px));max-height:calc(100% - 32px);border-radius:28px;background:var(--white);color:var(--ink);box-shadow:0 40px 120px -20px rgba(5,14,28,.6)}
+dialog.inq::backdrop{background:rgba(5,14,28,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+dialog.inq[open]{animation:pop .45s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.98)}}
+.inq-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:36px 36px 8px}
+.inq-head h2{font-size:30px}
+.inq-head p{color:var(--steel);font-size:15px;margin-top:8px}
+.x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-l);background:var(--white);cursor:pointer;display:grid;place-items:center}
+.x svg{width:18px;height:18px;stroke:var(--ink);stroke-width:2;fill:none}
+.x:hover{background:var(--ice)}
+form.inq-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:24px 36px 36px}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld.full{grid-column:1/-1}
+.fld label{font-size:14px;font-weight:600}
+.fld label em{font-style:normal;color:var(--cobalt)}
+.fld input,.fld textarea,.fld select{font:inherit;font-size:16px;color:var(--ink);background:var(--ice);border:1.5px solid transparent;border-radius:14px;padding:13px 16px;transition:border-color .2s,background .2s}
+.fld textarea{min-height:140px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--cobalt)!important;background:var(--white);box-shadow:0 0 0 4px rgba(47,107,255,.14)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{font-weight:500;font-size:14px;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line-l);transition:all .2s}
+.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.chips input:focus-visible+span{outline:2px solid var(--cobalt);outline-offset:2px}
+.agree{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--steel)}
+.agree input{margin-top:4px;width:18px;height:18px;accent-color:var(--cobalt)}
+.submit{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
+.submit .btn{border:0;cursor:pointer;font-family:inherit}
+.submit .btn[disabled]{opacity:.6;cursor:wait}
+.msg{font-size:14px;color:var(--steel)}
+.msg.err{color:#C0392B}
+.hp{position:absolute;left:-9999px}
+.done{padding:56px 36px 48px;text-align:center}
+.done .ok{width:72px;height:72px;margin:0 auto 24px;border-radius:50%;background:linear-gradient(135deg,var(--cobalt),var(--cyan));display:grid;place-items:center}
+.done .ok svg{width:34px;height:34px;stroke:#fff;stroke-width:2.4;fill:none}
+.done h2{font-size:28px;margin-bottom:10px}
+.done p{color:var(--steel);margin-bottom:28px}
+@media (max-width:600px){form.inq-form{grid-template-columns:1fr;padding:20px 22px 28px}.inq-head{padding:28px 22px 4px}.inq-head h2{font-size:24px}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.hero .fade,.hero .line span{opacity:1;transform:none}
+}
+
+@media (max-width:1080px){
+  nav ul li:not(:last-child){display:none}
+  .statement,.cats,.cgrid{grid-template-columns:1fr;gap:48px}
+  .cats .sticky{position:static}
+  .pillars{grid-template-columns:1fr}
+  .proc{grid-template-columns:1fr 1fr;row-gap:56px}
+  .rail{display:none}
+  .cta{grid-template-columns:1fr;padding:64px 40px}
+  .hero::after{background:linear-gradient(180deg,rgba(5,14,28,.2) 0%,rgba(5,14,28,.75) 55%,rgba(5,14,28,.95) 100%)}
+  .hero .wrap{padding-top:45vh;padding-bottom:96px}
+}
+@media (max-width:680px){
+  :root{--g:20px}
+  section{padding:96px 0}
+  .logo span{display:none}
+  .why{grid-template-columns:1fr}
+  .why div,.why div+div{padding:28px 0;border-left:0;border-bottom:1px solid var(--line-l)}
+  .proc{grid-template-columns:1fr}
+  .catlist li{grid-template-columns:56px minmax(0,1fr);padding:28px 0}
+  .catlist .ico{width:56px;height:56px;border-radius:16px}
+  .catlist .tag{display:none}
+  .people{grid-template-columns:1fr}
+  .cta{border-radius:24px;padding:52px 24px}
+  .scrollcue{display:none}
+}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="수천상사 처음으로">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#FFFFFF" fill-rule="evenodd" d="M50 0a50 50 0 1 1 0 100A50 50 0 0 1 50 0Zm0 30a20 20 0 1 0 0 40a20 20 0 0 0 0-40Z"/></svg>
+      <div><b>수천상사</b><br><span>SUCHEON TRADING</span></div>
+    </a>
+    <nav aria-label="주 메뉴">
+      <ul>
+        <li><a href="#about">회사 소개</a></li>
+        <li><a href="#business">사업 분야</a></li>
+        <li><a href="#process">진행 방식</a></li>
+        <li><a class="btn primary" href="#contact" data-inquiry>문의하기</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="kicker fade"><i></i>B2B 산업 자재 유통</p>
+      <h1><span class="line"><span>산업의 흐름을</span></span><span class="line"><span class="grad">끊김 없이 잇습니다</span></span></h1>
+      <p class="fade">수천상사는 산업 현장에 필요한 포장자재와 부품을 찾고, 보관하고, 제때 공급합니다. 거래처가 생산에만 집중할 수 있도록 공급망의 빈틈을 채웁니다.</p>
+      <div class="actions fade">
+        <a class="btn primary" href="#contact" data-inquiry>문의하기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn line" href="#about">회사 소개</a>
+      </div>
+    </div>
+    <div class="scrollcue" aria-hidden="true"></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>포장자재</span><span>산업용 부품</span><span>맞춤 소싱</span><span>창고 보관</span><span>정기 공급</span><span>B2B 납품</span>
+      <span>포장자재</span><span>산업용 부품</span><span>맞춤 소싱</span><span>창고 보관</span><span>정기 공급</span><span>B2B 납품</span>
+    </div>
+  </div>
+
+  <section id="about" class="light">
+    <div class="wrap">
+      <div class="statement">
+        <div class="rv">
+          <p class="eyebrow">회사 소개</p>
+          <h2>제조사와 현장 사이,<br>가장 믿을 수 있는 연결</h2>
+        </div>
+        <p class="lead rv">좋은 자재를 찾는 일부터 재고를 지키고 제때 보내는 일까지. 수천상사는 한 곳에서 책임지고, 거래처는 한 창구로 해결합니다.</p>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar rv">
+          <div class="art">
+            <svg viewBox="0 0 360 180" aria-hidden="true">
+              <g fill="none" stroke="#62D2FF" stroke-width="1.5">
+                <circle class="spin" cx="180" cy="90" r="58" stroke-dasharray="4 8" opacity=".6"/>
+                <circle class="spin rev" cx="180" cy="90" r="38" opacity=".9"/>
+              </g>
+              <circle cx="180" cy="90" r="16" fill="#2F6BFF"/>
+              <g fill="#FFFFFF" opacity=".9">
+                <circle class="bob" cx="70" cy="60" r="7"/><circle class="bob d2" cx="290" cy="56" r="7"/>
+                <circle class="bob d3" cx="96" cy="132" r="6"/><circle class="bob" cx="272" cy="126" r="6"/>
+              </g>
+              <g stroke="rgba(255,255,255,.3)" stroke-width="1" class="flow">
+                <path d="M77 62 145 80M283 58 216 80M101 129 150 104M266 124 212 104"/>
+              </g>
+            </svg>
+          </div>
+          <h3>소싱</h3>
+          <p>필요한 사양에 맞는 제조사를 찾고, 품질과 단가를 꼼꼼히 비교해 최적의 조건을 만듭니다.</p>
+        </article>
+        <article class="pillar rv">
+          <div class="art">
+            <svg viewBox="0 0 360 180" aria-hidden="true">
+              <path d="M100 150V78l80-42 80 42v72" fill="none" stroke="#62D2FF" stroke-width="1.5"/>
+              <g fill="#2F6BFF">
+                <rect class="bob" x="128" y="112" width="30" height="30" rx="4"/>
+                <rect class="bob d2" x="164" y="112" width="30" height="30" rx="4" fill="#4E86FF"/>
+                <rect class="bob d3" x="200" y="112" width="30" height="30" rx="4"/>
+                <rect class="bob d2" x="146" y="78" width="30" height="30" rx="4" fill="#62D2FF"/>
+                <rect class="bob" x="182" y="78" width="30" height="30" rx="4" fill="#4E86FF"/>
+              </g>
+              <path d="M70 150h220" stroke="rgba(255,255,255,.35)"/>
+            </svg>
+          </div>
+          <h3>보관</h3>
+          <p>자체 창고에서 품목별 재고를 관리해, 급한 요청에도 바로 꺼내 보낼 수 있게 준비합니다.</p>
+        </article>
+        <article class="pillar rv">
+          <div class="art">
+            <svg viewBox="0 0 360 180" aria-hidden="true">
+              <path class="flow" d="M30 132H330" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+              <g class="drive">
+                <rect x="120" y="82" width="70" height="42" rx="6" fill="#2F6BFF"/>
+                <path d="M190 94h26l16 16v14h-42z" fill="#62D2FF"/>
+                <circle cx="140" cy="128" r="8" fill="#FFFFFF"/><circle cx="212" cy="128" r="8" fill="#FFFFFF"/>
+              </g>
+              <g fill="none" stroke="#62D2FF" stroke-width="1.5" opacity=".7">
+                <circle class="spin" cx="300" cy="60" r="18" stroke-dasharray="3 5"/>
+                <path d="M292 60l6 6 10-12"/>
+              </g>
+            </svg>
+          </div>
+          <h3>공급</h3>
+          <p>약속한 일정과 수량에 맞춰 정확히 납품하고, 정산까지 깔끔하게 마무리합니다.</p>
+        </article>
+      </div>
+
+      <div class="why">
+        <div class="rv"><b>하나의 창구</b><p>여러 제조사를 따로 챙길 필요 없이 수천상사 한 곳과 이야기하면 됩니다.</p></div>
+        <div class="rv"><b>재고 기반 대응</b><p>미리 확보한 재고로 갑작스런 수요 변화에도 흔들리지 않습니다.</p></div>
+        <div class="rv"><b>투명한 거래</b><p>견적부터 정산까지 모든 과정을 명확한 기준과 기록으로 남깁니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="business" class="dark">
+    <div class="wrap cats">
+      <div class="sticky rv">
+        <p class="eyebrow">사업 분야</p>
+        <h2>현장이 멈추지 않도록<br>필요한 것을 공급합니다</h2>
+        <p class="lead">포장자재에서 시작해 산업 전반의 소모 자재까지 범위를 넓혀 가고 있습니다.</p>
+      </div>
+      <ul class="catlist">
+        <li class="rv">
+          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/></svg></div>
+          <div><h3>포장자재</h3><p>부품과 제품을 안전하게 지키는 각종 포장용 자재</p></div>
+          <span class="tag">주력</span>
+        </li>
+        <li class="rv">
+          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14 20 7l12 7v12l-12 7-12-7z"/><path d="M8 14l12 7 12-7M20 21v12"/></svg></div>
+          <div><h3>산업용 부품</h3><p>생산 라인에 필요한 플라스틱 등 각종 부품</p></div>
+          <span class="tag">확대 중</span>
+        </li>
+        <li class="rv">
+          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 30 30 10M22 10h8v8"/><circle cx="12" cy="12" r="4"/><circle cx="28" cy="28" r="4"/></svg></div>
+          <div><h3>맞춤 소싱</h3><p>도면이나 샘플만 있으면 생산 가능한 곳을 찾아 연결</p></div>
+          <span class="tag">상담</span>
+        </li>
+        <li class="rv">
+          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 12h20v16H5zM25 17h6l5 6v5H25"/><circle cx="11" cy="30" r="3"/><circle cx="30" cy="30" r="3"/></svg></div>
+          <div><h3>보관·정기 공급</h3><p>재고를 맡아 두고 필요한 주기에 맞춰 공급</p></div>
+          <span class="tag">운영</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process" class="white">
+    <div class="wrap">
+      <div class="statement" style="margin-bottom:0">
+        <div class="rv">
+          <p class="eyebrow">진행 방식</p>
+          <h2>문의 한 번으로<br>납품까지</h2>
+        </div>
+        <p class="lead rv">필요한 내용을 알려 주시면 이후 과정은 수천상사가 챙깁니다.</p>
+      </div>
+      <div class="proc" id="proc">
+        <div class="rail" aria-hidden="true"><i id="railfill"></i></div>
+        <div class="step"><span class="dot">1</span><h3>문의</h3><p>필요한 품목과 수량, 일정을 알려 주세요.</p></div>
+        <div class="step"><span class="dot">2</span><h3>견적·샘플</h3><p>조건에 맞는 견적과 샘플로 먼저 확인합니다.</p></div>
+        <div class="step"><span class="dot">3</span><h3>생산·입고</h3><p>확정된 물량을 생산해 창고에 준비합니다.</p></div>
+        <div class="step"><span class="dot">4</span><h3>납품·정산</h3><p>일정에 맞춰 보내고 깔끔하게 정산합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="white" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta rv">
+        <h2>필요한 자재가 있다면<br>지금 이야기해 주세요</h2>
+        <a class="btn" href="#contact" data-inquiry>문의 남기기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="dark">
+    <div class="wrap cgrid">
+      <div class="rv">
+        <p class="eyebrow">문의하기</p>
+        <h2>문의는<br>폼으로 남겨 주세요</h2>
+        <p class="lead">문의 남기기를 눌러 내용을 보내 주시면, 확인하는 대로 빠르게 회신드립니다.</p>
+        <div class="actions"><a class="btn primary" href="#contact" data-inquiry>문의 남기기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
+      </div>
+      <div class="addr"><div><b>주소</b>서울시 관악구 호암로26길 63</div><div><b>상호</b>수천상사 Sucheon Trading Co.</div></div>
+    </div>
+  </section>
+</main>
+
+<dialog class="inq" id="inq" aria-labelledby="inqTitle">
+  <div id="inqBody">
+    <div class="inq-head">
+      <div><h2 id="inqTitle">문의 남기기</h2><p>남겨 주신 내용은 담당자에게 바로 전달됩니다.</p></div>
+      <button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <form class="inq-form" id="inqForm" novalidate>
+      <div class="fld full">
+        <label>문의 유형</label>
+        <div class="chips" role="group" aria-label="문의 유형">
+          <label><input type="radio" name="문의유형" value="견적 요청" checked><span>견적 요청</span></label>
+          <label><input type="radio" name="문의유형" value="제품 문의"><span>제품 문의</span></label>
+          <label><input type="radio" name="문의유형" value="보관·정기 공급"><span>보관·정기 공급</span></label>
+          <label><input type="radio" name="문의유형" value="기타"><span>기타</span></label>
+        </div>
+      </div>
+      <div class="fld"><label for="f-co">회사명 <em>*</em></label><input id="f-co" name="회사명" required autocomplete="organization"></div>
+      <div class="fld"><label for="f-nm">담당자 <em>*</em></label><input id="f-nm" name="담당자" required autocomplete="name"></div>
+      <div class="fld"><label for="f-ph">연락처 <em>*</em></label><input id="f-ph" name="연락처" type="tel" required autocomplete="tel" placeholder="010-0000-0000"></div>
+      <div class="fld"><label for="f-em">이메일</label><input id="f-em" name="email" type="email" autocomplete="email" placeholder="회신 받을 메일"></div>
+      <div class="fld full"><label for="f-msg">문의 내용 <em>*</em></label><textarea id="f-msg" name="문의내용" required placeholder="필요한 품목, 수량, 희망 일정 등을 적어 주세요."></textarea></div>
+      <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="agree"><input type="checkbox" id="f-ag" required><span>문의 응대를 위해 위 정보를 수집·이용하는 데 동의합니다. (회신 후 보관 목적 외 사용하지 않음)</span></label>
+      <div class="submit">
+        <p class="msg" id="inqMsg" role="status" aria-live="polite"></p>
+        <button class="btn primary" type="submit" id="inqBtn">문의 보내기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+      </div>
+    </form>
+  </div>
+  <div class="done" id="inqDone" hidden>
+    <div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
+    <h2>문의를 보냈습니다</h2>
+    <p>확인하는 대로 남겨 주신 연락처로 회신드리겠습니다.</p>
+    <button class="btn primary" type="button" data-close style="border:0;cursor:pointer;font-family:inherit">닫기</button>
+  </div>
+</dialog>
+
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="수천상사 처음으로">
+      <svg viewBox="0 0 100 100" aria-hidden="true" style="width:20px;height:20px"><path fill="#FFFFFF" fill-rule="evenodd" d="M50 0a50 50 0 1 1 0 100A50 50 0 0 1 50 0Zm0 30a20 20 0 1 0 0 40a20 20 0 0 0 0-40Z"/></svg>
+      <b style="font-size:16px">수천상사</b>
+    </a>
+    <p>© 2026 수천상사. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(function(){document.body.classList.add('loaded')});
+
+  // header
+  var hdr=document.getElementById('hdr');
+  function onScroll(){hdr.classList.toggle('solid',window.scrollY>40);rail()}
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});
+  document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+
+  // process rail fills with scroll
+  var proc=document.getElementById('proc'),fill=document.getElementById('railfill'),steps=proc.querySelectorAll('.step');
+  function rail(){
+    var r=proc.getBoundingClientRect(),vh=window.innerHeight;
+    var p=Math.min(1,Math.max(0,(vh*.8-r.top)/(vh*.6)));
+    fill.style.width=(p*100)+'%';
+    steps.forEach(function(s,i){s.classList.toggle('on',p>=i/(steps.length-1)-.02)});
+  }
+  onScroll();
+
+
+  // inquiry dialog -> email via FormSubmit
+  var dlg=document.getElementById('inq'),form=document.getElementById('inqForm'),btn=document.getElementById('inqBtn'),msg=document.getElementById('inqMsg');
+  function openInq(e){if(!dlg.showModal)return;e.preventDefault();form.hidden=false;document.getElementById('inqBody').hidden=false;document.getElementById('inqDone').hidden=true;msg.textContent='';msg.className='msg';dlg.showModal();setTimeout(function(){document.getElementById('f-co').focus()},50)}
+  document.querySelectorAll('[data-inquiry]').forEach(function(a){a.addEventListener('click',openInq)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var bad=Array.prototype.find.call(form.querySelectorAll('[required]'),function(el){return el.type==='checkbox'?!el.checked:!el.value.trim()});
+    if(bad){msg.textContent=bad.type==='checkbox'?'개인정보 수집·이용에 동의해 주세요.':'필수 항목(*)을 입력해 주세요.';msg.className='msg err';bad.focus();return}
+    var em=form.email.value.trim();
+    if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent='이메일 형식을 확인해 주세요.';msg.className='msg err';form.email.focus();return}
+    var fd=new FormData(form);
+    var subj='[수천상사 홈페이지 문의] '+fd.get('문의유형')+' - '+fd.get('회사명');
+    fd.append('access_key','83d3c29c-e76f-4daa-83a2-3b4f4cc9ee02');fd.append('subject',subj);fd.append('from_name','수천상사 홈페이지');if(!fd.get('email'))fd.delete('email');if(!fd.get('botcheck'))fd.delete('botcheck');
+    btn.disabled=true;msg.textContent='보내는 중…';msg.className='msg';
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false')throw j;return j})})
+      .then(function(){form.reset();document.getElementById('inqBody').hidden=true;document.getElementById('inqDone').hidden=false})
+      .catch(function(j){var m=(j&&j.message)?String(j.message):'';
+        if(/activat/i.test(m)){msg.textContent='처음 한 번 메일 인증이 필요합니다. 수신 메일함에서 FormSubmit 인증 메일을 확인해 주세요.';msg.className='msg err';return}
+        msg.textContent='자동 전송이 안 됐습니다'+(m?' ('+m+')':'')+'. 잠시 뒤 다시 시도해 주세요.';msg.className='msg err'})
+      .finally(function(){btn.disabled=false});
+  });
+
+  // 3D tubes
+  var canvas=document.getElementById('scene');
+  if(!window.THREE){return}
+  var renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true})}catch(e){return}
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  var scene=new THREE.Scene();
+  scene.fog=new THREE.Fog(0x050E1C,14,34);
+  var cam=new THREE.PerspectiveCamera(36,1,.1,100);
+  cam.position.set(0,0,18);
+
+  scene.add(new THREE.HemisphereLight(0xBFD6FF,0x050E1C,.7));
+  var k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(5,8,10);scene.add(k);
+  var c1=new THREE.PointLight(0x2F6BFF,2.4,40);c1.position.set(-6,-4,6);scene.add(c1);
+  var c2=new THREE.PointLight(0x62D2FF,1.8,40);c2.position.set(8,5,4);scene.add(c2);
+
+  var outerMat=new THREE.MeshPhysicalMaterial({color:0xE6EEFF,metalness:.15,roughness:.18,clearcoat:1,clearcoatRoughness:.1,transparent:true,opacity:.82,side:THREE.FrontSide});
+  var innerMat=new THREE.MeshStandardMaterial({color:0x1E4FD8,metalness:.2,roughness:.35,side:THREE.BackSide});
+  var navyMat=new THREE.MeshPhysicalMaterial({color:0x0B3A66,metalness:.4,roughness:.25,clearcoat:1});
+
+  var group=new THREE.Group();scene.add(group);
+  var tubes=[];
+  function tube(r,len,mat){
+    var g=new THREE.Group();
+    var thick=r*.16;
+    var o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,48,1,true),mat||outerMat);
+    var i=new THREE.Mesh(new THREE.CylinderGeometry(r-thick,r-thick,len,48,1,true),innerMat);
+    var ringG=new THREE.RingGeometry(r-thick,r,48);
+    var e1=new THREE.Mesh(ringG,mat||outerMat);e1.rotation.x=-Math.PI/2;e1.position.y=len/2;
+    var e2=new THREE.Mesh(ringG,mat||outerMat);e2.rotation.x=Math.PI/2;e2.position.y=-len/2;
+    g.add(o,i,e1,e2);return g;
+  }
+  var rnd=function(a,b){return a+Math.random()*(b-a)};
+  var N=window.innerWidth<700?14:20;
+  for(var n=0;n<N;n++){
+    var r=rnd(.28,.75),len=rnd(3.2,7.5);
+    var t=tube(r,len,n%5===0?navyMat:null);
+    t.position.set(rnd(1.5,9.5),rnd(-5.5,5.5),rnd(-10,1));
+    t.rotation.set(rnd(-.4,.4),rnd(0,Math.PI),Math.PI/2.6+rnd(-.25,.25));
+    t.userData={sp:rnd(.15,.45),ph:rnd(0,6.28),amp:rnd(.15,.45),rs:rnd(-.12,.12),y0:t.position.y};
+    group.add(t);tubes.push(t);
+  }
+
+  var mx=0,my=0,tx=0,ty=0;
+  window.addEventListener('pointermove',function(e){tx=(e.clientX/window.innerWidth-.5);ty=(e.clientY/window.innerHeight-.5)},{passive:true});
+
+  function size(){
+    var w=canvas.clientWidth,h=canvas.clientHeight;
+    renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+    group.position.x=w<1080?-4.5:1.2;group.position.y=w<1080?2.6:0;
+  }
+  window.addEventListener('resize',size);size();
+
+  var visible=true;
+  new IntersectionObserver(function(es){visible=es[0].isIntersecting}).observe(canvas);
+  var clock=new THREE.Clock();
+  function loop(){
+    requestAnimationFrame(loop);
+    if(!visible)return;
+    var t=clock.getElapsedTime();
+    mx+=(tx-mx)*.04;my+=(ty-my)*.04;
+    group.rotation.y=mx*.35+(reduce?0:Math.sin(t*.12)*.12);
+    group.rotation.x=my*.2;
+    if(!reduce){tubes.forEach(function(m){var u=m.userData;m.position.y=u.y0+Math.sin(t*u.sp+u.ph)*u.amp;m.rotation.y+=u.rs*.01})}
+    renderer.render(scene,cam);
+  }
+  loop();
+})();
+</script>
+</body>
+</html>
