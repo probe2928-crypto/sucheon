@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>수천 | 산업용 부자재 B2B 공급</title>
-<meta name="description" content="수천은 안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류를 제조 협력사와 연결해 현장까지 공급하는 B2B 산업용 부자재 전문 업체입니다.">
+<meta name="description" content="수천은 안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류를 현장까지 공급하는 B2B 산업용 부자재 전문 업체입니다.">
 <meta property="og:title" content="수천 | 산업용 부자재 B2B 공급">
 <meta property="og:description" content="안전 보호구 · 물류자재 · 포장자재 · 플라스틱 성형 제품 · 공구류">
 <meta property="og:image" content="assets/og.png">
@@ -72,14 +72,27 @@ nav .cta::after{display:none}nav .cta:hover{background:var(--accent2);color:#fff
 .stage .plate .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s linear}
 .coord{position:absolute;left:8px;top:28px;font-size:11px;color:var(--mute);letter-spacing:.08em;line-height:1.8}
 
-/* key facts */
-.facts{background:var(--navy);color:#fff}
-.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.facts div{padding:30px 26px;border-left:1px solid rgba(255,255,255,.12)}
-.facts div:last-child{border-right:1px solid rgba(255,255,255,.12)}
-.facts b{display:block;font-size:18px;font-weight:700;margin-bottom:4px}
-.facts span{font-size:13.5px;color:#AFBCCD}
-.facts i{display:block;font-style:normal;font-size:11px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:10px}
+/* showroom */
+.show{background:radial-gradient(70% 90% at 70% 55%,#1C3866 0%,var(--navy2) 70%);color:#fff;overflow:hidden;border-bottom:1px solid #0A1628}
+.shw{display:grid;grid-template-columns:360px 1fr;align-items:center;min-height:560px;gap:20px}
+.show .no{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--accent);border-top:2px solid #fff;padding-top:12px;display:inline-block;min-width:160px}
+.show h2{font-size:clamp(30px,3.2vw,42px);line-height:1.25;margin:20px 0 12px;letter-spacing:-.02em}
+.show p{color:#AFBCCD;font-size:15px}
+.legend{margin:26px 0 30px;border-top:1px solid rgba(255,255,255,.12)}
+.legend button{all:unset;cursor:pointer;display:flex;justify-content:space-between;width:100%;box-sizing:border-box;padding:11px 2px;border-bottom:1px solid rgba(255,255,255,.12);font-size:14.5px;color:#C9D3E0;transition:color .2s,padding .25s}
+.legend button span{font-size:11px;color:#6E80A0;letter-spacing:.12em;font-weight:700}
+.legend button.on,.legend button:hover{color:#fff;padding-left:10px}
+.legend button.on span{color:var(--accent)}
+.ringwrap{position:relative;height:560px;perspective:1400px;perspective-origin:50% 38%;cursor:grab;touch-action:pan-y;user-select:none}
+.ringwrap:active{cursor:grabbing}
+.ring{position:absolute;left:50%;top:44%;width:0;height:0;transform-style:preserve-3d}
+.card3{position:absolute;width:230px;height:172px;left:-115px;top:-86px;background:#EEECE7;border:1px solid rgba(255,255,255,.18);box-shadow:0 30px 40px -20px rgba(0,0,0,.6);overflow:hidden;backface-visibility:hidden;transition:filter .4s,opacity .4s}
+.card3 img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.card3 b{position:absolute;left:0;right:0;bottom:0;background:rgba(13,29,54,.86);font-size:11.5px;font-weight:600;padding:5px 9px;color:#fff;display:flex;justify-content:space-between}
+.card3 b i{font-style:normal;color:var(--accent);font-size:10px;letter-spacing:.1em}
+.card3.dim{filter:grayscale(.85) brightness(.55)}
+.floor{position:absolute;left:8%;right:8%;bottom:70px;height:120px;background:radial-gradient(50% 50% at 50% 50%,rgba(98,140,210,.25),transparent 70%);transform:rotateX(75deg)}
+.drag{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:11.5px;letter-spacing:.14em;color:#7F90AC}
 
 /* sections */
 section.sec{padding:104px 0}
@@ -208,7 +221,7 @@ footer .fr{text-align:right}
   .hero .wrap{grid-template-columns:1fr;min-height:0}
   .hero .txt{padding:52px 0 0}
   .stage{height:420px;margin:0 -32px}
-  .facts .wrap{grid-template-columns:1fr 1fr}
+  .shw{grid-template-columns:1fr;padding-top:56px}.ringwrap{height:420px}
   .shead{grid-template-columns:1fr;gap:18px}
   .about,.qgrid,.cgrid{grid-template-columns:1fr;gap:36px}
   .ctabs{display:flex;overflow-x:auto}.ctabs button{flex:0 0 auto;padding:14px 18px}.ctabs .c{display:none}
@@ -220,7 +233,7 @@ footer .fr{text-align:right}
 }
 @media (max-width:620px){
   .wrap{padding:0 20px}.stage{margin:0 -20px;height:360px}
-  .terms,.ind,.facts .wrap{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}
+  .terms,.ind{grid-template-columns:1fr}.ringwrap{height:340px}.card3{width:150px;height:112px;left:-75px;top:-56px}.legend{display:none}.gal{grid-template-columns:1fr 1fr}
   .flow{grid-template-columns:1fr}
   .ftbl{grid-template-columns:1fr}.ftbl label.k{border-bottom:0;padding:10px 12px 4px;background:none}
   form.inq{padding:22px}
@@ -263,7 +276,7 @@ footer .fr{text-align:right}
     <div class="txt">
       <p class="tagline">INDUSTRIAL MATERIALS SUPPLY</p>
       <h1>생산 현장에 필요한<br>산업용 부자재,<br><em>수천</em>이 공급합니다</h1>
-      <p class="lead">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류까지. 검증된 제조 협력사와 고객사를 연결해 규격 확인부터 정기 납품, 정산까지 한 창구에서 관리합니다.</p>
+      <p class="lead">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류까지. 규격 확인부터 정기 납품, 정산까지 한 창구에서 관리합니다.</p>
       <div class="btns">
         <a class="btn p" href="#products">취급품목 보기 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="btn o" href="#contact">견적 문의</a>
@@ -277,14 +290,18 @@ footer .fr{text-align:right}
   </div>
 </section>
 
-<div class="facts">
-  <div class="wrap">
-    <div><i>01</i><b>단일 창구</b><span>여러 품목을 한 곳에서 발주·관리</span></div>
-    <div><i>02</i><b>제조사 직납</b><span>협력 제조사에서 고객 현장으로 바로 납품</span></div>
-    <div><i>03</i><b>정기 납품 체계</b><span>주 단위 납품 계획·실적 관리</span></div>
-    <div><i>04</i><b>전자세금계산서</b><span>월 마감 기준 투명한 정산</span></div>
+<section class="show" id="show" aria-label="취급 품목 쇼룸">
+  <div class="wrap shw">
+    <div class="stxt rv">
+      <span class="no">SHOWROOM</span>
+      <h2>다섯 분야,<br>한 창구에서</h2>
+      <p>안전 보호구 · 물류자재 · 포장자재 ·<br>플라스틱 성형 제품 · 공구류</p>
+      <div class="legend" id="legend"></div>
+      <a class="btn a" href="#products">전체 품목 보기 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </div>
+    <div class="ringwrap" id="ringwrap"><div class="floor"></div><div class="ring" id="ring"></div><span class="drag">드래그하여 둘러보기</span></div>
   </div>
-</div>
+</section>
 
 <section class="sec" id="about">
   <div class="wrap">
@@ -295,14 +312,14 @@ footer .fr{text-align:right}
     <div class="about">
       <div class="body rv">
         <p>수천은 제조 현장에서 매일 쓰이는 산업용 부자재를 공급하는 B2B 전문 업체입니다. 작업자를 보호하고, 부품을 담고·싣고·옮기고, 설비를 유지하는 데 필요한 자재를 고객사 사양에 맞춰 찾고 공급합니다.</p>
-        <p>품목마다 강점이 있는 제조 협력사와 함께 일하며, 수천은 규격 확인·샘플 승인·발주·납품 일정·정산을 책임지고 관리합니다. 고객사는 여러 공급처를 따로 챙길 필요 없이 수천 한 곳과 이야기하면 됩니다.</p>
+        <p>품목마다 검증된 공급처와 함께 일하며, 수천은 규격 확인·샘플 승인·발주·납품 일정·정산을 책임지고 관리합니다. 고객사는 여러 공급처를 따로 챙길 필요 없이 수천 한 곳과 이야기하면 됩니다.</p>
         <p>작은 소모 자재 하나도 라인을 멈추게 할 수 있다는 것을 알기에, 약속한 수량과 일정을 지키는 것을 가장 중요한 원칙으로 삼습니다.</p>
       </div>
       <div class="spec rv">
         <div><span class="k">상호</span><span class="v">수천 (SUCHEON)</span></div>
         <div><span class="k">사업 분야</span><span class="v">산업용 부자재 도매 · B2B 공급</span></div>
         <div><span class="k">주요 품목</span><span class="v">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류</span></div>
-        <div><span class="k">공급 방식</span><span class="v">제조 협력사 직납 · 정기 납품</span></div>
+        <div><span class="k">공급 방식</span><span class="v">정기 납품 · 맞춤 공급</span></div>
         <div><span class="k">거래 형태</span><span class="v">기업 간 거래 (전자세금계산서 발행)</span></div>
         <div><span class="k">사업자등록번호</span><span class="v num">778-09-03291</span></div>
       </div>
@@ -334,15 +351,15 @@ footer .fr{text-align:right}
     </div>
     <div class="flow rv">
       <div class="st"><span class="sn num">01</span><h4>문의·사양 확인</h4><p>품목, 수량, 도면·샘플, 희망 일정을 확인합니다.</p></div>
-      <div class="st"><span class="sn num">02</span><h4>견적·샘플</h4><p>적합한 제조 협력사를 선정해 견적과 샘플을 제출합니다.</p></div>
+      <div class="st"><span class="sn num">02</span><h4>견적·샘플</h4><p>조건에 맞는 견적과 샘플을 제출합니다.</p></div>
       <div class="st"><span class="sn num">03</span><h4>품질 승인</h4><p>치수·재질·외관을 고객사 기준으로 승인받습니다.</p></div>
-      <div class="st"><span class="sn num">04</span><h4>양산·정기 납품</h4><p>승인 사양 그대로 생산해 주 단위로 현장에 직납합니다.</p></div>
+      <div class="st"><span class="sn num">04</span><h4>양산·정기 납품</h4><p>승인 사양 그대로 생산해 주 단위로 현장에 납품합니다.</p></div>
       <div class="st"><span class="sn num">05</span><h4>월 마감·정산</h4><p>납품 실적 기준으로 전자세금계산서를 발행합니다.</p></div>
     </div>
     <div class="terms rv">
       <div><svg viewBox="0 0 32 32"><path d="M4 22h17V9H4zM21 14h5l3 4v4h-8"/><circle cx="9" cy="24" r="2.5"/><circle cx="25" cy="24" r="2.5"/></svg><b>도착지 기준 단가</b><span>포장·운송 조건을 포함한 단가로 명확하게 제시</span></div>
       <div><svg viewBox="0 0 32 32"><rect x="5" y="6" width="22" height="21"/><path d="M5 12h22M11 3v6M21 3v6M10 18h4M10 22h8"/></svg><b>주간 납품 계획</b><span>소요량에 맞춘 주 단위 납품 일정 운영</span></div>
-      <div><svg viewBox="0 0 32 32"><path d="M6 26V10l10-6 10 6v16z"/><path d="M11 26v-9h10v9M11 21h10"/></svg><b>적정 재고 관리</b><span>제조 협력사·고객사 재고를 함께 보고 부족 수량 사전 확인</span></div>
+      <div><svg viewBox="0 0 32 32"><path d="M6 26V10l10-6 10 6v16z"/><path d="M11 26v-9h10v9M11 21h10"/></svg><b>적정 재고 관리</b><span>공급처·고객사 재고를 함께 보고 부족 수량 사전 확인</span></div>
       <div><svg viewBox="0 0 32 32"><path d="M8 4h12l6 6v18H8z"/><path d="M20 4v6h6M12 16h10M12 21h10"/></svg><b>투명한 정산</b><span>납품 실적·세금계산서·대금 지급 기록 관리</span></div>
     </div>
   </div>
@@ -362,7 +379,7 @@ footer .fr{text-align:right}
           <tr><th>재질</th><td>지정 재질 사용 여부 확인, 변경 시 사전 승인</td></tr>
           <tr><th>샘플 승인</th><td>양산 전 샘플 제출 및 고객사 승인 후 생산</td></tr>
           <tr><th>포장 사양</th><td>박스 규격·입수·라벨 등 납품 포장 기준 준수</td></tr>
-          <tr><th>불량 대응</th><td>문제 발생 시 제조 협력사와 원인 확인 및 개선 조치</td></tr>
+          <tr><th>불량 대응</th><td>문제 발생 시 원인 확인 및 개선 조치</td></tr>
         </tbody>
       </table>
       <div class="rv">
@@ -479,6 +496,38 @@ fimg.addEventListener('pointerleave',function(){hov=false});
 (function sway(now){requestAnimationFrame(sway);if(fimg.classList.contains('swap'))return;var x=hov?tx:Math.sin(now/2600)*.18,y=hov?ty:Math.cos(now/3400)*.1;if(reduce){x=y=0}
  fimgEl.style.transform='rotateY('+(x*18)+'deg) rotateX('+(-y*12)+'deg) translateZ(0)'})(0);
 selC(0);
+
+/* ================= SHOWROOM RING ================= */
+(function(){
+ var ring=document.getElementById('ring'),wrap=document.getElementById('ringwrap'),legend=document.getElementById('legend');
+ var picks=[[0,0],[1,0],[2,0],[3,0],[4,0],[0,1],[1,1],[2,2],[3,13],[1,2],[2,1],[3,8]];
+ var N=picks.length,cards=[];
+ function radius(){return wrap.clientWidth<500?280:wrap.clientWidth<900?440:560}
+ picks.forEach(function(p,i){var c=C[p[0]],it=c.items[p[1]];if(!it)return;var d=document.createElement('div');d.className='card3';d.dataset.c=p[0];
+  d.innerHTML='<img alt="'+it[1]+'" src="'+src(it[0])+'"><b>'+it[1]+'<i>'+c.en+'</i></b>';d.onclick=function(){if(moved>6)return;selC(p[0]);showItem(p[0],p[1]);document.getElementById('products').scrollIntoView({behavior:'smooth'})};
+  ring.appendChild(d);cards.push(d)});
+ C.forEach(function(c,i){var b=document.createElement('button');b.innerHTML=c.name+'<span>'+String(i+1).padStart(2,'0')+'</span>';b.onclick=function(){focus(i)};legend.appendChild(b)});
+ var ang=0,vel=.12,drag=false,lx=0,moved=0,focusC=-1,target=null,lastY=scrollY,vis=false;
+ function place(){var R=radius();cards.forEach(function(d,i){var a=i/cards.length*360;d.style.transform='rotateY('+a+'deg) translateZ('+R+'px)'})}
+ place();addEventListener('resize',place);
+ function focus(i){focusC=i;legend.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k===i)});
+  cards.forEach(function(d){d.classList.toggle('dim',+d.dataset.c!==i)});
+  var idx=cards.findIndex(function(d){return +d.dataset.c===i});var want=-idx/cards.length*360;var cur=ang%360;var diff=((want-cur)%360+540)%360-180;target=ang+diff;vel=0;
+  clearTimeout(focus.t);focus.t=setTimeout(function(){focusC=-1;cards.forEach(function(d){d.classList.remove('dim')});legend.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});target=null;vel=.12},5000)}
+ wrap.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;moved=0;target=null});
+ addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-lx;lx=e.clientX;moved+=Math.abs(dx);vel=dx*.25;ang+=vel});
+ addEventListener('pointerup',function(){if(drag){drag=false;if(Math.abs(vel)<.05)vel=.12}});
+ new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(wrap);
+ (function loop(){requestAnimationFrame(loop);var dy=scrollY-lastY;lastY=scrollY;if(!vis)return;
+  if(target!==null){ang+=(target-ang)*.08}
+  else if(!drag){vel+=(.12-vel)*.02;ang+=reduce?0:vel+dy*.05}
+  ring.style.transform='translateZ(-'+(radius()*1.25)+'px) rotateX(-6deg) rotateY('+ang+'deg)';
+ })();
+})();
+
+/* featured auto-advance */
+(function(){var k=0,hold=false;fimg.addEventListener('pointerenter',function(){hold=true});fimg.addEventListener('pointerleave',function(){hold=false});gal.addEventListener('click',function(){hold=true;setTimeout(function(){hold=false},8000)});
+ setInterval(function(){if(hold||document.hidden)return;var r=fimg.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var n=C[curC].items.length;var on=[].indexOf.call(gal.children,gal.querySelector('.gi.on'));k=(on+1)%n;showItem(curC,k)},3800)})();
 
 /* ================= inquiry form ================= */
 var form=document.getElementById('inqForm'),btn=document.getElementById('inqBtn'),msg=document.getElementById('inqMsg');
@@ -689,7 +738,7 @@ function easeBack(t){t=Math.min(1,Math.max(0,t));var c=1.4;return 1+(c+1)*Math.p
   var p=Math.min(1,t/total);bar.style.width=(p*100)+'%';
   if(p>=1&&last!=='done'){last='done';pt.textContent='적재 구성 완료';}
   // slow orbit + parallax
-  var a=-.5+(reduce?0:Math.sin(now/9000)*.16)+mx*.22,rad=5.3;
+  var sp=Math.min(1,scrollY/700);var a=-.5+(reduce?0:Math.sin(now/9000)*.16)+mx*.22+sp*.9,rad=5.3+sp*1.2;
   cam.position.set(Math.sin(a)*rad,2.55-my*.4,Math.cos(a)*rad);cam.lookAt(-.1,.28,-.15);
   R.render(S,cam);
  }
