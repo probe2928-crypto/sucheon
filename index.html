@@ -3,602 +3,708 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>수천상사 | 산업 자재 소싱·보관·공급 파트너</title>
-<meta name="description" content="수천상사는 포장자재와 산업용 부품을 소싱하고 보관해, 필요한 곳에 필요한 때 공급하는 B2B 유통 파트너입니다.">
-<meta property="og:title" content="수천상사 Sucheon Trading Co.">
-<meta property="og:description" content="산업 자재 소싱 · 보관 · 공급 파트너">
+<title>수천 | 산업용 부자재 B2B 공급</title>
+<meta name="description" content="수천은 안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류를 제조 협력사와 연결해 현장까지 공급하는 B2B 산업용 부자재 전문 업체입니다.">
+<meta property="og:title" content="수천 | 산업용 부자재 B2B 공급">
+<meta property="og:description" content="안전 보호구 · 물류자재 · 포장자재 · 플라스틱 성형 제품 · 공구류">
 <meta property="og:image" content="assets/og.png">
-<meta name="theme-color" content="#050E1C">
+<meta name="theme-color" content="#13294B">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
-  --night:#050E1C; --deep:#0A1F3D; --navy:#0B3A66;
-  --cobalt:#2F6BFF; --cyan:#62D2FF;
-  --ice:#F3F6FA; --white:#FFFFFF;
-  --ink:#0B1424; --steel:#4E5A6B; --mist:#93A3BA;
-  --line-l:#DCE3EC; --line-d:rgba(255,255,255,.12);
-  --wrap:1320px; --g:40px;
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --navy:#13294B; --navy2:#0D1D36; --steel:#3B4654; --ink:#1B1F24; --sub:#5B6573; --mute:#8A93A0;
+  --paper:#F3F2EE; --paper2:#E9E7E1; --white:#FFFFFF; --line:#D6D3CB; --line2:#C4C0B6;
+  --accent:#D8571E; --accent2:#B9461A;
+  --wrap:1240px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--night);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--g)}
+body{background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.num{font-family:"Pretendard Variable",sans-serif;font-feature-settings:"tnum";letter-spacing:.02em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* utility bar */
+.util{background:var(--navy2);color:#AEB8C6;font-size:12.5px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;height:34px}
+.util span+span::before{content:"|";margin:0 12px;color:#4A5A72}
+.util a{color:#fff}
 
 /* header */
-header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .4s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
-header.solid{background:rgba(5,14,28,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line-d)}
-.bar{display:flex;align-items:center;justify-content:space-between;height:80px;color:var(--white)}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo svg{width:28px;height:28px}
-.logo b{font-size:19px;font-weight:700;letter-spacing:.04em}
-.logo span{font-size:12px;color:var(--mist);letter-spacing:.06em}
-nav ul{display:flex;align-items:center;gap:40px;list-style:none;font-size:15px;font-weight:500}
-nav a{text-decoration:none;opacity:.82;transition:opacity .2s}
-nav a:hover{opacity:1}
-.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:transform .3s var(--ease),background .3s,box-shadow .3s}
-.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s var(--ease)}
-.btn:hover svg{transform:translateX(4px)}
-.btn.primary{background:var(--cobalt);color:var(--white);box-shadow:0 10px 30px -10px rgba(47,107,255,.8)}
-.btn.primary:hover{background:#4A7FFF}
-.btn.line{border:1px solid rgba(255,255,255,.35);color:var(--white)}
-.btn.line:hover{background:rgba(255,255,255,.08)}
-nav .btn{min-height:42px;padding:0 20px;opacity:1}
+header{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:38px;height:38px;background:var(--navy);display:grid;place-items:center}
+.logo .mk svg{width:22px;height:22px}
+.logo b{display:block;font-size:22px;font-weight:800;letter-spacing:.02em;color:var(--navy);line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.18em;color:var(--mute);margin-top:4px;font-weight:600}
+nav ul{display:flex;list-style:none;gap:2px;align-items:center}
+nav a{display:block;padding:0 18px;line-height:76px;font-size:15.5px;font-weight:600;color:var(--steel);position:relative}
+nav a::after{content:"";position:absolute;left:18px;right:18px;bottom:-1px;height:3px;background:var(--accent);transform:scaleX(0);transition:transform .25s}
+nav a:hover{color:var(--navy)}nav a:hover::after{transform:scaleX(1)}
+nav .cta{margin-left:14px;line-height:44px;background:var(--accent);color:#fff;padding:0 22px}
+nav .cta::after{display:none}nav .cta:hover{background:var(--accent2);color:#fff}
+.menu{display:none;background:none;border:0;width:40px;height:40px}
 
 /* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;background:radial-gradient(120% 90% at 78% 40%,#0E2C5A 0%,#081A36 38%,var(--night) 72%);color:var(--white);display:flex;align-items:center}
-#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,14,28,.96) 0%,rgba(5,14,28,.8) 34%,rgba(5,14,28,.25) 56%,rgba(5,14,28,0) 70%);pointer-events:none}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:120px}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--cyan);margin-bottom:28px}
-.kicker i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(98,210,255,.7);animation:pulse 2.4s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(98,210,255,0)}100%{box-shadow:0 0 0 0 rgba(98,210,255,0)}}
-.hero h1{font-size:clamp(44px,6.2vw,92px);line-height:1.06;font-weight:750;letter-spacing:-.035em;max-width:11em}
-.hero h1 .line{display:block;overflow:hidden}
-.hero h1 .line span{display:block}
-.grad{background:linear-gradient(92deg,#FFFFFF 0%,#BFD6FF 45%,var(--cyan) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{margin-top:32px;font-size:clamp(17px,1.4vw,20px);line-height:1.7;color:rgba(234,241,251,.78);max-width:31em}
-.actions{display:flex;gap:14px;margin-top:44px;flex-wrap:wrap}
-.scrollcue{position:absolute;z-index:2;left:50%;bottom:32px;transform:translateX(-50%);width:26px;height:42px;border:1.5px solid rgba(255,255,255,.4);border-radius:14px}
-.scrollcue::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:var(--white);animation:cue 1.8s var(--ease) infinite}
-@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+.hero{background:linear-gradient(180deg,#F7F6F2 0%,var(--paper) 100%);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:center;min-height:620px}
+.hero .txt{padding:64px 0;position:relative;z-index:2}
+.tagline{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.12em;margin-bottom:22px}
+.tagline::before{content:"";width:28px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(34px,4.3vw,54px);line-height:1.22;font-weight:800;letter-spacing:-.025em;color:var(--navy)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:22px;font-size:17.5px;color:var(--sub);max-width:30em}
+.hero .btns{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2}
+.btn.p{background:var(--navy);color:#fff}.btn.p:hover{background:#0A1A33}
+.btn.o{border-color:var(--line2);color:var(--navy);background:#fff}.btn.o:hover{border-color:var(--navy)}
+.btn.a{background:var(--accent);color:#fff}.btn.a:hover{background:var(--accent2)}
+.stage{position:relative;height:620px;margin-right:-32px}
+#hero3d{position:absolute;inset:0;width:100%;height:100%}
+.stage .plate{position:absolute;right:28px;bottom:26px;background:rgba(255,255,255,.88);border:1px solid var(--line);padding:12px 16px;font-size:12px;color:var(--sub);min-width:210px;backdrop-filter:blur(4px)}
+.stage .plate b{display:block;color:var(--navy);font-size:13.5px;margin-bottom:2px}
+.stage .plate .bar{height:2px;background:var(--line);margin-top:8px;overflow:hidden}
+.stage .plate .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s linear}
+.coord{position:absolute;left:8px;top:28px;font-size:11px;color:var(--mute);letter-spacing:.08em;line-height:1.8}
 
-/* marquee */
-.marquee{background:var(--night);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);overflow:hidden;color:rgba(255,255,255,.88)}
-.track{display:flex;width:max-content;animation:slide 38s linear infinite}
-.track span{display:inline-flex;align-items:center;gap:40px;padding:26px 20px 26px 0;font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.01em;white-space:nowrap}
-.track span::after{content:"";width:10px;height:10px;border:2px solid var(--cobalt);border-radius:50%}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* key facts */
+.facts{background:var(--navy);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:30px 26px;border-left:1px solid rgba(255,255,255,.12)}
+.facts div:last-child{border-right:1px solid rgba(255,255,255,.12)}
+.facts b{display:block;font-size:18px;font-weight:700;margin-bottom:4px}
+.facts span{font-size:13.5px;color:#AFBCCD}
+.facts i{display:block;font-style:normal;font-size:11px;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:10px}
 
 /* sections */
-section{padding:150px 0;position:relative}
-.light{background:var(--ice);color:var(--ink)}
-.white{background:var(--white);color:var(--ink)}
-.dark{background:var(--night);color:var(--white)}
-.eyebrow{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:600;color:var(--cobalt);margin-bottom:22px}
-.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
-.dark .eyebrow{color:var(--cyan)}
-h2{font-size:clamp(34px,4vw,60px);line-height:1.12;font-weight:750;letter-spacing:-.03em}
-.lead{font-size:clamp(17px,1.35vw,20px);color:var(--steel);max-width:34em;margin-top:24px}
-.dark .lead{color:rgba(234,241,251,.7)}
+section.sec{padding:104px 0}
+.sec.w{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shead{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:52px;align-items:end}
+.shead .no{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.14em;border-top:2px solid var(--navy);padding-top:14px}
+.shead .no small{display:block;color:var(--mute);font-weight:600;letter-spacing:.1em;margin-top:2px}
+.shead h2{font-size:clamp(28px,3vw,38px);line-height:1.3;letter-spacing:-.02em;color:var(--navy);font-weight:800}
+.shead p{margin-top:12px;color:var(--sub);max-width:42em}
 
-/* about: statement + pillars */
-.statement{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--g);align-items:end;margin-bottom:96px}
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.pillar{position:relative;background:var(--white);border:1px solid var(--line-l);border-radius:28px;padding:40px 36px 44px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
-.pillar:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(11,58,102,.35)}
-.pillar .art{height:180px;margin:-8px -8px 28px;border-radius:20px;background:linear-gradient(160deg,#0B2550,#071733);position:relative;overflow:hidden}
-.pillar .art svg{position:absolute;inset:0;width:100%;height:100%}
-.pillar h3{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
-.pillar p{color:var(--steel)}
+/* about */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:56px}
+.about .body p{color:var(--steel);font-size:16.5px}
+.about .body p+p{margin-top:16px}
+.spec{border-top:2px solid var(--navy)}
+.spec div{display:grid;grid-template-columns:130px 1fr;border-bottom:1px solid var(--line);padding:14px 4px;font-size:15px}
+.spec dt,.spec .k{color:var(--mute);font-weight:600}
+.spec .v{color:var(--ink);font-weight:600}
 
-/* svg art motion */
-.spin{transform-origin:center;transform-box:fill-box;animation:spin 18s linear infinite}
-.spin.rev{animation-direction:reverse;animation-duration:26s}
-@keyframes spin{to{transform:rotate(360deg)}}
-.flow{stroke-dasharray:6 10;animation:flow 1.6s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-32}}
-.bob{animation:bob 3.2s ease-in-out infinite}
-.bob.d2{animation-delay:-1s}.bob.d3{animation-delay:-2s}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.drive{animation:drive 6s var(--ease) infinite}
-@keyframes drive{0%{transform:translateX(-40px);opacity:0}15%,80%{opacity:1}100%{transform:translateX(60px);opacity:0}}
+/* catalog */
+.ctabs{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-bottom:0;background:#fff}
+.ctabs button{all:unset;box-sizing:border-box;cursor:pointer;padding:18px 18px 16px;border-right:1px solid var(--line);position:relative;transition:background .2s}
+.ctabs button:last-child{border-right:0}
+.ctabs button:hover{background:var(--paper)}
+.ctabs .n{display:block;font-size:11.5px;font-weight:700;color:var(--mute);letter-spacing:.12em}
+.ctabs .t{display:block;font-size:16.5px;font-weight:700;color:var(--steel);margin-top:2px}
+.ctabs .c{position:absolute;right:16px;top:18px;font-size:12px;color:var(--mute)}
+.ctabs button[aria-selected=true]{background:var(--navy)}
+.ctabs button[aria-selected=true] .t{color:#fff}.ctabs button[aria-selected=true] .n{color:var(--accent)}.ctabs button[aria-selected=true] .c{color:#9FB0C6}
+.ctabs button[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--accent)}
+.feat{display:grid;grid-template-columns:1.25fr 1fr;border:1px solid var(--line);background:#fff;min-height:460px}
+.fimg{position:relative;background:#EEECE7;transition:background .4s;border-right:1px solid var(--line);display:grid;place-items:center;overflow:hidden;perspective:1000px}
+.fimg img{width:92%;height:92%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.1,1),opacity .35s;-webkit-mask-image:radial-gradient(closest-side,#000 82%,transparent 100%);mask-image:radial-gradient(closest-side,#000 82%,transparent 100%)}
+.fimg .code{position:absolute;left:16px;top:14px;font-size:11.5px;color:var(--mute);letter-spacing:.12em;font-weight:700}
+.fimg.swap img{opacity:0;transform:translateY(10px) scale(.97)}
+.finfo{padding:34px 32px;display:flex;flex-direction:column}
+.finfo .cat{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.12em}
+.finfo h3{font-size:26px;color:var(--navy);margin:6px 0 10px;letter-spacing:-.02em}
+.finfo p{color:var(--sub);font-size:15px}
+.finfo .spec{margin-top:20px}
+.finfo .spec div{grid-template-columns:92px 1fr;padding:11px 2px;font-size:14px}
+.finfo .btn{margin-top:auto;align-self:flex-start}
+.fade{animation:fd .45s ease both}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);margin-top:28px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.gi{border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;padding:14px 14px 16px;cursor:pointer;transition:background .2s;animation:fd .4s ease both}
+.gi:hover,.gi.on{background:#FBFAF7}
+.gi.on{box-shadow:inset 0 -3px 0 var(--accent)}
+.gi .th{aspect-ratio:4/3;background:#EEECE7;display:grid;place-items:center;overflow:hidden;perspective:800px}
+.gi .th img{width:100%;height:100%;object-fit:contain;transition:transform .35s}
+.gi h4{font-size:14.5px;color:var(--navy);margin-top:10px}
+.gi span{font-size:11px;color:var(--mute);font-weight:700;letter-spacing:.1em}
+.tilt{transform-style:preserve-3d}
+.tilt::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(400px circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.35),transparent 55%);opacity:0;transition:opacity .3s}
+.tilt:hover::after{opacity:1}
+.note{margin-top:16px;font-size:12.5px;color:var(--mute)}
 
-/* categories */
-.cats{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
-.cats .sticky{position:sticky;top:130px}
-.cats h2{font-size:clamp(32px,3.2vw,48px)}
-.catlist{list-style:none;border-top:1px solid var(--line-d)}
-.catlist li{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:24px;align-items:center;padding:40px 0;border-bottom:1px solid var(--line-d);transition:padding .5s var(--ease)}
-.catlist li:hover{padding-left:12px}
-.catlist .ico{width:72px;height:72px;border-radius:20px;background:linear-gradient(145deg,rgba(47,107,255,.25),rgba(98,210,255,.08));border:1px solid rgba(98,210,255,.25);display:grid;place-items:center}
-.catlist .ico svg{width:38px;height:38px;stroke:var(--cyan);fill:none;stroke-width:1.5}
-.catlist h3{font-size:clamp(22px,2vw,30px);font-weight:700;letter-spacing:-.02em}
-.catlist p{color:rgba(234,241,251,.66);margin-top:6px;font-size:16px}
-.catlist .tag{font-size:13px;color:var(--mist);border:1px solid var(--line-d);border-radius:999px;padding:6px 14px;white-space:nowrap}
+/* supply */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--navy)}
+.flow .st{padding:26px 20px 28px;border-right:1px solid var(--line);position:relative}
+.flow .st:last-child{border-right:0}
+.flow .st .sn{font-size:34px;font-weight:800;color:var(--paper2);line-height:1;-webkit-text-stroke:1px var(--line2)}
+.flow .st h4{font-size:17px;color:var(--navy);margin:14px 0 6px}
+.flow .st p{font-size:14px;color:var(--sub)}
+.flow .st::after{content:"";position:absolute;right:-6px;top:38px;width:10px;height:10px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg);background:#fff}
+.flow .st:last-child::after{display:none}
+.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border:1px solid var(--line);background:#fff}
+.terms div{padding:24px 22px;border-right:1px solid var(--line)}
+.terms div:last-child{border-right:0}
+.terms svg{width:30px;height:30px;stroke:var(--navy);fill:none;stroke-width:1.5;margin-bottom:12px}
+.terms b{display:block;color:var(--navy);font-size:15.5px;margin-bottom:4px}
+.terms span{font-size:13.5px;color:var(--sub)}
 
-/* why: big numbers that are words */
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:80px;border-top:1px solid var(--line-l)}
-.why div{padding:40px 36px 0 0}
-.why div+div{padding-left:36px;border-left:1px solid var(--line-l)}
-.why b{display:block;font-size:clamp(28px,2.6vw,40px);font-weight:750;letter-spacing:-.03em;background:linear-gradient(90deg,var(--navy),var(--cobalt));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
-.why p{color:var(--steel)}
-
-/* process with scroll progress */
-.proc{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:88px}
-.rail{position:absolute;left:0;right:0;top:27px;height:2px;background:var(--line-l)}
-.rail i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--cobalt),var(--cyan));transition:width .2s linear}
-.step{position:relative;padding-top:84px}
-.step .dot{position:absolute;top:0;left:0;width:56px;height:56px;border-radius:50%;background:var(--white);border:2px solid var(--line-l);display:grid;place-items:center;font-weight:700;color:var(--mist);transition:all .5s var(--ease)}
-.step.on .dot{border-color:var(--cobalt);background:var(--cobalt);color:var(--white);box-shadow:0 0 0 8px rgba(47,107,255,.12)}
-.step h3{font-size:22px;font-weight:700;margin-bottom:8px}
-.step p{color:var(--steel);font-size:16px}
-
-/* cta band */
-.cta{position:relative;overflow:hidden;border-radius:36px;padding:96px 72px;background:linear-gradient(120deg,#0A2A5E,#1E4FD8 55%,#3AA8F0);color:var(--white);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
-.cta::before{content:"";position:absolute;width:520px;height:520px;right:-120px;top:-200px;border-radius:50%;border:70px solid rgba(255,255,255,.08);animation:spin 40s linear infinite}
-.cta::after{content:"";position:absolute;width:240px;height:240px;right:220px;bottom:-140px;border-radius:50%;border:34px solid rgba(255,255,255,.07)}
-.cta h2{position:relative;z-index:1}
-.cta .btn{position:relative;z-index:1;background:var(--white);color:var(--navy)}
-.cta .btn:hover{transform:translateY(-2px)}
+/* quality */
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.qtable{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+.qtable th,.qtable td{border:1px solid var(--line);padding:13px 16px;text-align:left;vertical-align:top}
+.qtable thead th{background:var(--navy);color:#fff;font-weight:600;border-color:var(--navy)}
+.qtable tbody th{background:var(--paper);color:var(--navy);width:30%}
+.qtable td{color:var(--sub)}
+.ind{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.ind div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px;background:#fff}
+.ind b{display:block;color:var(--navy);margin-bottom:4px}
+.ind span{font-size:13.5px;color:var(--sub)}
+.ind i{font-style:normal;display:block;font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.12em;margin-bottom:8px}
 
 /* contact */
-.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;margin-top:0}
-.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.person{border:1px solid var(--line-d);border-radius:24px;padding:36px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,0));transition:border-color .4s}
-.person:hover{border-color:rgba(98,210,255,.45)}
-.person .role{font-size:14px;color:var(--cyan)}
-.person h3{font-size:30px;font-weight:700;margin:4px 0 28px;letter-spacing:-.02em}
-.person a{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:17px;padding:8px 0;color:rgba(255,255,255,.9)}
-.person a svg{width:18px;height:18px;stroke:var(--mist);fill:none;stroke-width:1.6;flex:none}
-.person a:hover{color:var(--white)}
-.addr{grid-column:1/-1;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:72px;padding-top:32px;border-top:1px solid var(--line-d);color:rgba(234,241,251,.75)}
-.addr b{color:var(--white);font-weight:600;margin-right:10px}
-
-footer{background:var(--night);color:rgba(234,241,251,.5);font-size:14px;border-top:1px solid var(--line-d)}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:32px;padding-bottom:32px;flex-wrap:wrap}
-footer .logo{color:var(--white)}
-
-/* reveal (headings + blocks), one consistent move */
-.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.hero .line span{transform:translateY(105%);transition:transform 1.1s var(--ease)}
-.loaded .hero .line span{transform:none}
-.loaded .hero .line:nth-child(2) span{transition-delay:.12s}
-.hero .fade{opacity:0;transform:translateY(16px);transition:opacity 1s var(--ease) .45s,transform 1s var(--ease) .45s}
-.loaded .hero .fade{opacity:1;transform:none}
-
-
-/* inquiry dialog */
-dialog.inq{border:0;padding:0;margin:auto;width:min(640px,calc(100% - 32px));max-height:calc(100% - 32px);border-radius:28px;background:var(--white);color:var(--ink);box-shadow:0 40px 120px -20px rgba(5,14,28,.6)}
-dialog.inq::backdrop{background:rgba(5,14,28,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-dialog.inq[open]{animation:pop .45s var(--ease)}
-@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.98)}}
-.inq-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:36px 36px 8px}
-.inq-head h2{font-size:30px}
-.inq-head p{color:var(--steel);font-size:15px;margin-top:8px}
-.x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-l);background:var(--white);cursor:pointer;display:grid;place-items:center}
-.x svg{width:18px;height:18px;stroke:var(--ink);stroke-width:2;fill:none}
-.x:hover{background:var(--ice)}
-form.inq-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:24px 36px 36px}
-.fld{display:flex;flex-direction:column;gap:8px}
-.fld.full{grid-column:1/-1}
-.fld label{font-size:14px;font-weight:600}
-.fld label em{font-style:normal;color:var(--cobalt)}
-.fld input,.fld textarea,.fld select{font:inherit;font-size:16px;color:var(--ink);background:var(--ice);border:1.5px solid transparent;border-radius:14px;padding:13px 16px;transition:border-color .2s,background .2s}
-.fld textarea{min-height:140px;resize:vertical}
-.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--cobalt)!important;background:var(--white);box-shadow:0 0 0 4px rgba(47,107,255,.14)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{font-weight:500;font-size:14px;cursor:pointer}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line-l);transition:all .2s}
-.chips input:checked+span{background:var(--navy);border-color:var(--navy);color:var(--white)}
-.chips input:focus-visible+span{outline:2px solid var(--cobalt);outline-offset:2px}
-.agree{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--steel)}
-.agree input{margin-top:4px;width:18px;height:18px;accent-color:var(--cobalt)}
-.submit{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
-.submit .btn{border:0;cursor:pointer;font-family:inherit}
-.submit .btn[disabled]{opacity:.6;cursor:wait}
-.msg{font-size:14px;color:var(--steel)}
-.msg.err{color:#C0392B}
+.contact{background:var(--navy2);color:#fff;padding:96px 0}
+.cgrid{display:grid;grid-template-columns:1fr 1.35fr;gap:64px}
+.contact .no{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.14em;border-top:2px solid #fff;padding-top:14px;display:inline-block;min-width:200px}
+.contact h2{font-size:clamp(28px,3vw,38px);margin:22px 0 14px;line-height:1.3}
+.contact .lead{color:#AFBCCD}
+.contact ul.chk{list-style:none;margin-top:28px}
+.contact ul.chk li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#D3DBE6;font-size:15px;display:flex;gap:10px}
+.contact ul.chk li::before{content:"";flex:0 0 7px;height:7px;background:var(--accent);margin-top:9px}
+form.inq{background:#fff;color:var(--ink);padding:34px}
+.ftbl{display:grid;grid-template-columns:120px 1fr;border-top:2px solid var(--navy)}
+.ftbl label.k{background:var(--paper);padding:14px;font-size:14px;font-weight:700;color:var(--navy);border-bottom:1px solid var(--line);display:flex;align-items:center}
+.ftbl label.k em{color:var(--accent);font-style:normal;margin-left:3px}
+.ftbl .v{padding:8px 10px;border-bottom:1px solid var(--line)}
+.ftbl input[type=text],.ftbl input[type=tel],.ftbl input[type=email],.ftbl textarea,.ftbl select{width:100%;border:1px solid var(--line);padding:10px 12px;font:inherit;font-size:15px;background:#fff;border-radius:0}
+.ftbl textarea{min-height:120px;resize:vertical}
+.ftbl input:focus,.ftbl textarea:focus,.ftbl select:focus{outline:none;border-color:var(--navy)}
+.radios{display:flex;flex-wrap:wrap;gap:6px 16px;padding:6px 2px;font-size:14.5px}
+.radios label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.agree{display:flex;gap:8px;font-size:13px;color:var(--sub);margin-top:16px;align-items:flex-start}
+.agree input{margin-top:4px}
+.fend{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;flex-wrap:wrap}
+.msg{font-size:13.5px;color:var(--sub)}.msg.err{color:#C0392B}.msg.ok{color:#1E7B45;font-weight:700}
 .hp{position:absolute;left:-9999px}
-.done{padding:56px 36px 48px;text-align:center}
-.done .ok{width:72px;height:72px;margin:0 auto 24px;border-radius:50%;background:linear-gradient(135deg,var(--cobalt),var(--cyan));display:grid;place-items:center}
-.done .ok svg{width:34px;height:34px;stroke:#fff;stroke-width:2.4;fill:none}
-.done h2{font-size:28px;margin-bottom:10px}
-.done p{color:var(--steel);margin-bottom:28px}
-@media (max-width:600px){form.inq-form{grid-template-columns:1fr;padding:20px 22px 28px}.inq-head{padding:28px 22px 4px}.inq-head h2{font-size:24px}}
 
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .rv,.hero .fade,.hero .line span{opacity:1;transform:none}
-}
+/* footer */
+footer{background:#0A1628;color:#8796AB;font-size:13px;padding:40px 0 48px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer .fl b{color:#fff;font-size:17px;letter-spacing:.04em}
+footer .fl p{margin-top:12px;line-height:1.9}
+footer .fl p span+span::before{content:"|";margin:0 10px;color:#3A4A62}
+footer .fr{text-align:right}
 
-@media (max-width:1080px){
-  nav ul li:not(:last-child){display:none}
-  .statement,.cats,.cgrid{grid-template-columns:1fr;gap:48px}
-  .cats .sticky{position:static}
-  .pillars{grid-template-columns:1fr}
-  .proc{grid-template-columns:1fr 1fr;row-gap:56px}
-  .rail{display:none}
-  .cta{grid-template-columns:1fr;padding:64px 40px}
-  .hero::after{background:linear-gradient(180deg,rgba(5,14,28,.2) 0%,rgba(5,14,28,.75) 55%,rgba(5,14,28,.95) 100%)}
-  .hero .wrap{padding-top:45vh;padding-bottom:96px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  nav ul{display:none}.menu{display:block}
+  nav.open ul{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 0}
+  nav.open a{line-height:48px}nav.open .cta{margin:8px 18px}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero .txt{padding:52px 0 0}
+  .stage{height:420px;margin:0 -32px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .shead{grid-template-columns:1fr;gap:18px}
+  .about,.qgrid,.cgrid{grid-template-columns:1fr;gap:36px}
+  .ctabs{display:flex;overflow-x:auto}.ctabs button{flex:0 0 auto;padding:14px 18px}.ctabs .c{display:none}
+  .feat{grid-template-columns:1fr}.fimg{height:340px;border-right:0;border-bottom:1px solid var(--line)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .flow{grid-template-columns:1fr 1fr}.flow .st{border-bottom:1px solid var(--line)}.flow .st::after{display:none}
+  .terms{grid-template-columns:1fr 1fr}.terms div{border-bottom:1px solid var(--line)}
+  .util .wrap span:nth-child(2){display:none}
 }
-@media (max-width:680px){
-  :root{--g:20px}
-  section{padding:96px 0}
-  .logo span{display:none}
-  .why{grid-template-columns:1fr}
-  .why div,.why div+div{padding:28px 0;border-left:0;border-bottom:1px solid var(--line-l)}
-  .proc{grid-template-columns:1fr}
-  .catlist li{grid-template-columns:56px minmax(0,1fr);padding:28px 0}
-  .catlist .ico{width:56px;height:56px;border-radius:16px}
-  .catlist .tag{display:none}
-  .people{grid-template-columns:1fr}
-  .cta{border-radius:24px;padding:52px 24px}
-  .scrollcue{display:none}
+@media (max-width:620px){
+  .wrap{padding:0 20px}.stage{margin:0 -20px;height:360px}
+  .terms,.ind,.facts .wrap{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr}
+  .ftbl{grid-template-columns:1fr}.ftbl label.k{border-bottom:0;padding:10px 12px 4px;background:none}
+  form.inq{padding:22px}
+  .util{display:none}
+  footer .fr{text-align:left}
+  .stage .plate,.coord{display:none}
 }
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
-<body>
-<header id="hdr">
-  <div class="wrap bar">
-    <a class="logo" href="#top" aria-label="수천상사 처음으로">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#FFFFFF" fill-rule="evenodd" d="M50 0a50 50 0 1 1 0 100A50 50 0 0 1 50 0Zm0 30a20 20 0 1 0 0 40a20 20 0 0 0 0-40Z"/></svg>
-      <div><b>수천상사</b><br><span>SUCHEON TRADING</span></div>
+<body id="top">
+
+<div class="util"><div class="wrap">
+  <div><span>B2B 산업용 부자재 공급</span><span>사업자등록번호 778-09-03291</span></div>
+  <div><a href="#contact">견적문의 바로가기 ›</a></div>
+</div></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="수천 처음으로">
+      <span class="mk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M3 6h18v3H3zM3 10.5h18v3H3zM3 15h18v3H3z" opacity=".25"/><path fill="#fff" d="M3 6h7v12H3z"/><path fill="#D8571E" d="M14 15h7v3h-7z"/></svg></span>
+      <span><b>수천</b><small>INDUSTRIAL SUPPLY</small></span>
     </a>
-    <nav aria-label="주 메뉴">
+    <nav id="gnb">
+      <button class="menu" aria-label="메뉴" onclick="this.parentNode.classList.toggle('open')"><svg viewBox="0 0 24 24" width="24" height="24" stroke="#13294B" stroke-width="2" fill="none"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <ul>
-        <li><a href="#about">회사 소개</a></li>
-        <li><a href="#business">사업 분야</a></li>
-        <li><a href="#process">진행 방식</a></li>
-        <li><a class="btn primary" href="#contact" data-inquiry>문의하기</a></li>
+        <li><a href="#about">회사소개</a></li>
+        <li><a href="#products">취급품목</a></li>
+        <li><a href="#supply">공급방식</a></li>
+        <li><a href="#quality">품질관리</a></li>
+        <li><a class="cta" href="#contact">견적 문의</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero" style="padding:0">
-    <canvas id="scene" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <p class="kicker fade"><i></i>B2B 산업 자재 유통</p>
-      <h1><span class="line"><span>산업의 흐름을</span></span><span class="line"><span class="grad">끊김 없이 잇습니다</span></span></h1>
-      <p class="fade">수천상사는 산업 현장에 필요한 포장자재와 부품을 찾고, 보관하고, 제때 공급합니다. 거래처가 생산에만 집중할 수 있도록 공급망의 빈틈을 채웁니다.</p>
-      <div class="actions fade">
-        <a class="btn primary" href="#contact" data-inquiry>문의하기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="btn line" href="#about">회사 소개</a>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="txt">
+      <p class="tagline">INDUSTRIAL MATERIALS SUPPLY</p>
+      <h1>생산 현장에 필요한<br>산업용 부자재,<br><em>수천</em>이 공급합니다</h1>
+      <p class="lead">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류까지. 검증된 제조 협력사와 고객사를 연결해 규격 확인부터 정기 납품, 정산까지 한 창구에서 관리합니다.</p>
+      <div class="btns">
+        <a class="btn p" href="#products">취급품목 보기 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn o" href="#contact">견적 문의</a>
       </div>
     </div>
-    <div class="scrollcue" aria-hidden="true"></div>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="track">
-      <span>포장자재</span><span>산업용 부품</span><span>맞춤 소싱</span><span>창고 보관</span><span>정기 공급</span><span>B2B 납품</span>
-      <span>포장자재</span><span>산업용 부품</span><span>맞춤 소싱</span><span>창고 보관</span><span>정기 공급</span><span>B2B 납품</span>
+    <div class="stage" aria-hidden="true">
+      <canvas id="hero3d"></canvas>
+      <div class="coord num" id="coord">SC-STAGE 01<br>LOAD · 1100 × 1100</div>
+      <div class="plate"><b id="plateT">적재 구성 확인 중</b><span id="plateS">물류 · 포장 · 성형 · 공구</span><div class="bar"><i id="plateBar"></i></div></div>
     </div>
   </div>
+</section>
 
-  <section id="about" class="light">
-    <div class="wrap">
-      <div class="statement">
-        <div class="rv">
-          <p class="eyebrow">회사 소개</p>
-          <h2>제조사와 현장 사이,<br>가장 믿을 수 있는 연결</h2>
-        </div>
-        <p class="lead rv">좋은 자재를 찾는 일부터 재고를 지키고 제때 보내는 일까지. 수천상사는 한 곳에서 책임지고, 거래처는 한 창구로 해결합니다.</p>
+<div class="facts">
+  <div class="wrap">
+    <div><i>01</i><b>단일 창구</b><span>여러 품목을 한 곳에서 발주·관리</span></div>
+    <div><i>02</i><b>제조사 직납</b><span>협력 제조사에서 고객 현장으로 바로 납품</span></div>
+    <div><i>03</i><b>정기 납품 체계</b><span>주 단위 납품 계획·실적 관리</span></div>
+    <div><i>04</i><b>전자세금계산서</b><span>월 마감 기준 투명한 정산</span></div>
+  </div>
+</div>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="no">01 회사소개<small>ABOUT</small></div>
+      <div><h2>현장의 부자재 조달을<br>단순하고 정확하게</h2></div>
+    </div>
+    <div class="about">
+      <div class="body rv">
+        <p>수천은 제조 현장에서 매일 쓰이는 산업용 부자재를 공급하는 B2B 전문 업체입니다. 작업자를 보호하고, 부품을 담고·싣고·옮기고, 설비를 유지하는 데 필요한 자재를 고객사 사양에 맞춰 찾고 공급합니다.</p>
+        <p>품목마다 강점이 있는 제조 협력사와 함께 일하며, 수천은 규격 확인·샘플 승인·발주·납품 일정·정산을 책임지고 관리합니다. 고객사는 여러 공급처를 따로 챙길 필요 없이 수천 한 곳과 이야기하면 됩니다.</p>
+        <p>작은 소모 자재 하나도 라인을 멈추게 할 수 있다는 것을 알기에, 약속한 수량과 일정을 지키는 것을 가장 중요한 원칙으로 삼습니다.</p>
       </div>
-
-      <div class="pillars">
-        <article class="pillar rv">
-          <div class="art">
-            <svg viewBox="0 0 360 180" aria-hidden="true">
-              <g fill="none" stroke="#62D2FF" stroke-width="1.5">
-                <circle class="spin" cx="180" cy="90" r="58" stroke-dasharray="4 8" opacity=".6"/>
-                <circle class="spin rev" cx="180" cy="90" r="38" opacity=".9"/>
-              </g>
-              <circle cx="180" cy="90" r="16" fill="#2F6BFF"/>
-              <g fill="#FFFFFF" opacity=".9">
-                <circle class="bob" cx="70" cy="60" r="7"/><circle class="bob d2" cx="290" cy="56" r="7"/>
-                <circle class="bob d3" cx="96" cy="132" r="6"/><circle class="bob" cx="272" cy="126" r="6"/>
-              </g>
-              <g stroke="rgba(255,255,255,.3)" stroke-width="1" class="flow">
-                <path d="M77 62 145 80M283 58 216 80M101 129 150 104M266 124 212 104"/>
-              </g>
-            </svg>
-          </div>
-          <h3>소싱</h3>
-          <p>필요한 사양에 맞는 제조사를 찾고, 품질과 단가를 꼼꼼히 비교해 최적의 조건을 만듭니다.</p>
-        </article>
-        <article class="pillar rv">
-          <div class="art">
-            <svg viewBox="0 0 360 180" aria-hidden="true">
-              <path d="M100 150V78l80-42 80 42v72" fill="none" stroke="#62D2FF" stroke-width="1.5"/>
-              <g fill="#2F6BFF">
-                <rect class="bob" x="128" y="112" width="30" height="30" rx="4"/>
-                <rect class="bob d2" x="164" y="112" width="30" height="30" rx="4" fill="#4E86FF"/>
-                <rect class="bob d3" x="200" y="112" width="30" height="30" rx="4"/>
-                <rect class="bob d2" x="146" y="78" width="30" height="30" rx="4" fill="#62D2FF"/>
-                <rect class="bob" x="182" y="78" width="30" height="30" rx="4" fill="#4E86FF"/>
-              </g>
-              <path d="M70 150h220" stroke="rgba(255,255,255,.35)"/>
-            </svg>
-          </div>
-          <h3>보관</h3>
-          <p>자체 창고에서 품목별 재고를 관리해, 급한 요청에도 바로 꺼내 보낼 수 있게 준비합니다.</p>
-        </article>
-        <article class="pillar rv">
-          <div class="art">
-            <svg viewBox="0 0 360 180" aria-hidden="true">
-              <path class="flow" d="M30 132H330" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
-              <g class="drive">
-                <rect x="120" y="82" width="70" height="42" rx="6" fill="#2F6BFF"/>
-                <path d="M190 94h26l16 16v14h-42z" fill="#62D2FF"/>
-                <circle cx="140" cy="128" r="8" fill="#FFFFFF"/><circle cx="212" cy="128" r="8" fill="#FFFFFF"/>
-              </g>
-              <g fill="none" stroke="#62D2FF" stroke-width="1.5" opacity=".7">
-                <circle class="spin" cx="300" cy="60" r="18" stroke-dasharray="3 5"/>
-                <path d="M292 60l6 6 10-12"/>
-              </g>
-            </svg>
-          </div>
-          <h3>공급</h3>
-          <p>약속한 일정과 수량에 맞춰 정확히 납품하고, 정산까지 깔끔하게 마무리합니다.</p>
-        </article>
-      </div>
-
-      <div class="why">
-        <div class="rv"><b>하나의 창구</b><p>여러 제조사를 따로 챙길 필요 없이 수천상사 한 곳과 이야기하면 됩니다.</p></div>
-        <div class="rv"><b>재고 기반 대응</b><p>미리 확보한 재고로 갑작스런 수요 변화에도 흔들리지 않습니다.</p></div>
-        <div class="rv"><b>투명한 거래</b><p>견적부터 정산까지 모든 과정을 명확한 기준과 기록으로 남깁니다.</p></div>
+      <div class="spec rv">
+        <div><span class="k">상호</span><span class="v">수천 (SUCHEON)</span></div>
+        <div><span class="k">사업 분야</span><span class="v">산업용 부자재 도매 · B2B 공급</span></div>
+        <div><span class="k">주요 품목</span><span class="v">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류</span></div>
+        <div><span class="k">공급 방식</span><span class="v">제조 협력사 직납 · 정기 납품</span></div>
+        <div><span class="k">거래 형태</span><span class="v">기업 간 거래 (전자세금계산서 발행)</span></div>
+        <div><span class="k">사업자등록번호</span><span class="v num">778-09-03291</span></div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="business" class="dark">
-    <div class="wrap cats">
-      <div class="sticky rv">
-        <p class="eyebrow">사업 분야</p>
-        <h2>현장이 멈추지 않도록<br>필요한 것을 공급합니다</h2>
-        <p class="lead">포장자재에서 시작해 산업 전반의 소모 자재까지 범위를 넓혀 가고 있습니다.</p>
+<section class="sec w" id="products">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="no">02 취급품목<small>PRODUCTS</small></div>
+      <div><h2>현장에 필요한 5개 분야<br>산업용 부자재</h2><p>안전 보호구부터 물류자재, 포장자재, 플라스틱 성형 제품, 공구류까지. 규격은 고객사 도면·샘플 기준으로 맞춰 공급합니다.</p></div>
+    </div>
+    <div class="ctabs rv" id="ctabs" role="tablist"></div>
+    <div class="feat rv" id="feat">
+      <div class="fimg tilt" id="fimg"><img id="fimgEl" alt=""><span class="code num" id="fcode"></span></div>
+      <div class="finfo" id="finfo"></div>
+    </div>
+    <div class="gal" id="gal"></div>
+    <p class="note">※ 이미지는 취급 품목 예시입니다. 실제 규격·색상은 고객사 사양에 따라 달라집니다.</p>
+  </div>
+</section>
+
+<section class="sec" id="supply">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="no">03 공급방식<small>SUPPLY</small></div>
+      <div><h2>문의에서 정기 납품까지,<br>정해진 절차로 진행합니다</h2></div>
+    </div>
+    <div class="flow rv">
+      <div class="st"><span class="sn num">01</span><h4>문의·사양 확인</h4><p>품목, 수량, 도면·샘플, 희망 일정을 확인합니다.</p></div>
+      <div class="st"><span class="sn num">02</span><h4>견적·샘플</h4><p>적합한 제조 협력사를 선정해 견적과 샘플을 제출합니다.</p></div>
+      <div class="st"><span class="sn num">03</span><h4>품질 승인</h4><p>치수·재질·외관을 고객사 기준으로 승인받습니다.</p></div>
+      <div class="st"><span class="sn num">04</span><h4>양산·정기 납품</h4><p>승인 사양 그대로 생산해 주 단위로 현장에 직납합니다.</p></div>
+      <div class="st"><span class="sn num">05</span><h4>월 마감·정산</h4><p>납품 실적 기준으로 전자세금계산서를 발행합니다.</p></div>
+    </div>
+    <div class="terms rv">
+      <div><svg viewBox="0 0 32 32"><path d="M4 22h17V9H4zM21 14h5l3 4v4h-8"/><circle cx="9" cy="24" r="2.5"/><circle cx="25" cy="24" r="2.5"/></svg><b>도착지 기준 단가</b><span>포장·운송 조건을 포함한 단가로 명확하게 제시</span></div>
+      <div><svg viewBox="0 0 32 32"><rect x="5" y="6" width="22" height="21"/><path d="M5 12h22M11 3v6M21 3v6M10 18h4M10 22h8"/></svg><b>주간 납품 계획</b><span>소요량에 맞춘 주 단위 납품 일정 운영</span></div>
+      <div><svg viewBox="0 0 32 32"><path d="M6 26V10l10-6 10 6v16z"/><path d="M11 26v-9h10v9M11 21h10"/></svg><b>적정 재고 관리</b><span>제조 협력사·고객사 재고를 함께 보고 부족 수량 사전 확인</span></div>
+      <div><svg viewBox="0 0 32 32"><path d="M8 4h12l6 6v18H8z"/><path d="M20 4v6h6M12 16h10M12 21h10"/></svg><b>투명한 정산</b><span>납품 실적·세금계산서·대금 지급 기록 관리</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec w" id="quality">
+  <div class="wrap">
+    <div class="shead rv">
+      <div class="no">04 품질관리<small>QUALITY</small></div>
+      <div><h2>승인된 사양 그대로,<br>매번 같은 품질로</h2></div>
+    </div>
+    <div class="qgrid">
+      <table class="qtable rv">
+        <thead><tr><th>관리 항목</th><th>확인 내용</th></tr></thead>
+        <tbody>
+          <tr><th>치수·공차</th><td>고객사 도면 기준 치수와 허용 오차 확인</td></tr>
+          <tr><th>재질</th><td>지정 재질 사용 여부 확인, 변경 시 사전 승인</td></tr>
+          <tr><th>샘플 승인</th><td>양산 전 샘플 제출 및 고객사 승인 후 생산</td></tr>
+          <tr><th>포장 사양</th><td>박스 규격·입수·라벨 등 납품 포장 기준 준수</td></tr>
+          <tr><th>불량 대응</th><td>문제 발생 시 제조 협력사와 원인 확인 및 개선 조치</td></tr>
+        </tbody>
+      </table>
+      <div class="rv">
+        <p style="color:var(--sub);margin-bottom:18px">이런 현장에 맞는 부자재를 공급합니다.</p>
+        <div class="ind">
+          <div><i>AUTOMOTIVE</i><b>자동차 부품</b><span>부품 보호용 성형 제품, 트레이, 물류자재</span></div>
+          <div><i>MACHINERY</i><b>기계·베어링</b><span>정밀 부품 포장재, 공구·체결부품</span></div>
+          <div><i>ELECTRONICS</i><b>전기·전자</b><span>공정 간 이송 트레이, 완충재</span></div>
+          <div><i>LOGISTICS</i><b>물류·보관</b><span>메쉬 파레트, 적재 랙, 슬링벨트, 보호구</span></div>
+        </div>
       </div>
-      <ul class="catlist">
-        <li class="rv">
-          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="6"/></svg></div>
-          <div><h3>포장자재</h3><p>부품과 제품을 안전하게 지키는 각종 포장용 자재</p></div>
-          <span class="tag">주력</span>
-        </li>
-        <li class="rv">
-          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14 20 7l12 7v12l-12 7-12-7z"/><path d="M8 14l12 7 12-7M20 21v12"/></svg></div>
-          <div><h3>산업용 부품</h3><p>생산 라인에 필요한 플라스틱 등 각종 부품</p></div>
-          <span class="tag">확대 중</span>
-        </li>
-        <li class="rv">
-          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 30 30 10M22 10h8v8"/><circle cx="12" cy="12" r="4"/><circle cx="28" cy="28" r="4"/></svg></div>
-          <div><h3>맞춤 소싱</h3><p>도면이나 샘플만 있으면 생산 가능한 곳을 찾아 연결</p></div>
-          <span class="tag">상담</span>
-        </li>
-        <li class="rv">
-          <div class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 12h20v16H5zM25 17h6l5 6v5H25"/><circle cx="11" cy="30" r="3"/><circle cx="30" cy="30" r="3"/></svg></div>
-          <div><h3>보관·정기 공급</h3><p>재고를 맡아 두고 필요한 주기에 맞춰 공급</p></div>
-          <span class="tag">운영</span>
-        </li>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div class="rv">
+      <span class="no">05 견적문의 · CONTACT</span>
+      <h2>필요한 자재와 수량을<br>알려 주세요</h2>
+      <p class="lead">남겨 주신 내용을 확인한 뒤 담당자가 회신드립니다.</p>
+      <ul class="chk">
+        <li>도면이나 샘플 사진이 있으면 더 정확한 견적이 가능합니다.</li>
+        <li>월 예상 사용량과 납품 장소를 함께 적어 주세요.</li>
+        <li>정기 납품 및 신규 품목 소싱 상담도 가능합니다.</li>
       </ul>
     </div>
-  </section>
-
-  <section id="process" class="white">
-    <div class="wrap">
-      <div class="statement" style="margin-bottom:0">
-        <div class="rv">
-          <p class="eyebrow">진행 방식</p>
-          <h2>문의 한 번으로<br>납품까지</h2>
-        </div>
-        <p class="lead rv">필요한 내용을 알려 주시면 이후 과정은 수천상사가 챙깁니다.</p>
+    <form class="inq rv" id="inqForm" novalidate>
+      <div class="ftbl">
+        <label class="k">문의 유형</label>
+        <div class="v"><div class="radios">
+          <label><input type="radio" name="문의유형" value="견적 요청" checked> 견적 요청</label>
+          <label><input type="radio" name="문의유형" value="제품 문의"> 제품 문의</label>
+          <label><input type="radio" name="문의유형" value="정기 납품"> 정기 납품</label>
+          <label><input type="radio" name="문의유형" value="기타"> 기타</label>
+        </div></div>
+        <label class="k" for="f-item">품목</label>
+        <div class="v"><select id="f-item" name="품목"><option>안전 보호구</option><option>물류자재</option><option>포장자재</option><option>플라스틱 성형 제품</option><option>공구류</option><option>기타 / 여러 품목</option></select></div>
+        <label class="k" for="f-co">회사명<em>*</em></label>
+        <div class="v"><input type="text" id="f-co" name="회사명" required autocomplete="organization"></div>
+        <label class="k" for="f-nm">담당자<em>*</em></label>
+        <div class="v"><input type="text" id="f-nm" name="담당자" required autocomplete="name"></div>
+        <label class="k" for="f-ph">연락처<em>*</em></label>
+        <div class="v"><input type="tel" id="f-ph" name="연락처" required autocomplete="tel" placeholder="010-0000-0000"></div>
+        <label class="k" for="f-em">이메일</label>
+        <div class="v"><input type="email" id="f-em" name="email" autocomplete="email" placeholder="회신 받을 메일"></div>
+        <label class="k" for="f-msg">문의 내용<em>*</em></label>
+        <div class="v"><textarea id="f-msg" name="문의내용" required placeholder="규격, 수량, 납품 장소, 희망 일정 등을 적어 주세요."></textarea></div>
       </div>
-      <div class="proc" id="proc">
-        <div class="rail" aria-hidden="true"><i id="railfill"></i></div>
-        <div class="step"><span class="dot">1</span><h3>문의</h3><p>필요한 품목과 수량, 일정을 알려 주세요.</p></div>
-        <div class="step"><span class="dot">2</span><h3>견적·샘플</h3><p>조건에 맞는 견적과 샘플로 먼저 확인합니다.</p></div>
-        <div class="step"><span class="dot">3</span><h3>생산·입고</h3><p>확정된 물량을 생산해 창고에 준비합니다.</p></div>
-        <div class="step"><span class="dot">4</span><h3>납품·정산</h3><p>일정에 맞춰 보내고 깔끔하게 정산합니다.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="white" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta rv">
-        <h2>필요한 자재가 있다면<br>지금 이야기해 주세요</h2>
-        <a class="btn" href="#contact" data-inquiry>문의 남기기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="dark">
-    <div class="wrap cgrid">
-      <div class="rv">
-        <p class="eyebrow">문의하기</p>
-        <h2>문의는<br>폼으로 남겨 주세요</h2>
-        <p class="lead">문의 남기기를 눌러 내용을 보내 주시면, 확인하는 대로 빠르게 회신드립니다.</p>
-        <div class="actions"><a class="btn primary" href="#contact" data-inquiry>문의 남기기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
-      </div>
-      <div class="addr"><div><b>주소</b>서울시 관악구 호암로26길 63</div><div><b>상호</b>수천상사 Sucheon Trading Co.</div></div>
-    </div>
-  </section>
-</main>
-
-<dialog class="inq" id="inq" aria-labelledby="inqTitle">
-  <div id="inqBody">
-    <div class="inq-head">
-      <div><h2 id="inqTitle">문의 남기기</h2><p>남겨 주신 내용은 담당자에게 바로 전달됩니다.</p></div>
-      <button class="x" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    </div>
-    <form class="inq-form" id="inqForm" novalidate>
-      <div class="fld full">
-        <label>문의 유형</label>
-        <div class="chips" role="group" aria-label="문의 유형">
-          <label><input type="radio" name="문의유형" value="견적 요청" checked><span>견적 요청</span></label>
-          <label><input type="radio" name="문의유형" value="제품 문의"><span>제품 문의</span></label>
-          <label><input type="radio" name="문의유형" value="보관·정기 공급"><span>보관·정기 공급</span></label>
-          <label><input type="radio" name="문의유형" value="기타"><span>기타</span></label>
-        </div>
-      </div>
-      <div class="fld"><label for="f-co">회사명 <em>*</em></label><input id="f-co" name="회사명" required autocomplete="organization"></div>
-      <div class="fld"><label for="f-nm">담당자 <em>*</em></label><input id="f-nm" name="담당자" required autocomplete="name"></div>
-      <div class="fld"><label for="f-ph">연락처 <em>*</em></label><input id="f-ph" name="연락처" type="tel" required autocomplete="tel" placeholder="010-0000-0000"></div>
-      <div class="fld"><label for="f-em">이메일</label><input id="f-em" name="email" type="email" autocomplete="email" placeholder="회신 받을 메일"></div>
-      <div class="fld full"><label for="f-msg">문의 내용 <em>*</em></label><textarea id="f-msg" name="문의내용" required placeholder="필요한 품목, 수량, 희망 일정 등을 적어 주세요."></textarea></div>
       <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="agree"><input type="checkbox" id="f-ag" required><span>문의 응대를 위해 위 정보를 수집·이용하는 데 동의합니다. (회신 후 보관 목적 외 사용하지 않음)</span></label>
-      <div class="submit">
-        <p class="msg" id="inqMsg" role="status" aria-live="polite"></p>
-        <button class="btn primary" type="submit" id="inqBtn">문의 보내기 <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
-      </div>
+      <label class="agree"><input type="checkbox" id="f-ag" required><span>문의 응대를 위해 위 정보를 수집·이용하는 데 동의합니다. (회신 목적 외 사용하지 않음)</span></label>
+      <div class="fend"><p class="msg" id="inqMsg" role="status" aria-live="polite"></p><button class="btn a" type="submit" id="inqBtn">문의 보내기 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
     </form>
   </div>
-  <div class="done" id="inqDone" hidden>
-    <div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></div>
-    <h2>문의를 보냈습니다</h2>
-    <p>확인하는 대로 남겨 주신 연락처로 회신드리겠습니다.</p>
-    <button class="btn primary" type="button" data-close style="border:0;cursor:pointer;font-family:inherit">닫기</button>
-  </div>
-</dialog>
-
+</section>
+</main>
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="수천상사 처음으로">
-      <svg viewBox="0 0 100 100" aria-hidden="true" style="width:20px;height:20px"><path fill="#FFFFFF" fill-rule="evenodd" d="M50 0a50 50 0 1 1 0 100A50 50 0 0 1 50 0Zm0 30a20 20 0 1 0 0 40a20 20 0 0 0 0-40Z"/></svg>
-      <b style="font-size:16px">수천상사</b>
-    </a>
-    <p>© 2026 수천상사. All rights reserved.</p>
+    <div class="fl">
+      <b>수천</b>
+      <p><span>상호 수천</span><span class="num">사업자등록번호 778-09-03291</span><br>산업용 부자재 도매 · B2B 공급</p>
+    </div>
+    <div class="fr"><p>문의는 견적문의 양식으로 남겨 주세요.</p><p>© 2026 수천. All rights reserved.</p></div>
   </div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 (function(){
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  requestAnimationFrame(function(){document.body.classList.add('loaded')});
+'use strict';
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // header
-  var hdr=document.getElementById('hdr');
-  function onScroll(){hdr.classList.toggle('solid',window.scrollY>40);rail()}
-  window.addEventListener('scroll',onScroll,{passive:true});
+/* ---------- reveal ---------- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('#gnb a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('gnb').classList.remove('open')})});
 
-  // reveal
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});
-  document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+/* ---------- product data ---------- */
+var C=[
+ {id:'safety',en:'SAFETY',name:'안전 보호구',desc:'작업자의 눈·귀·손을 보호하는 현장 필수 보호구. 작업 환경과 위험 요인에 맞는 제품을 선정해 공급합니다.',spec:[['주요 품목','보안경, 귀덮개, 내열 장갑 등'],['선정 기준','작업 환경·위험 요인별'],['인증','필요 인증 여부 확인 후 공급'],['공급','사이즈·수량별 정기 공급']],
+  items:[['sf-glasses','보안경'],['sf-earmuff','귀덮개'],['sf-glove','내열 장갑']]},
+ {id:'logi',en:'LOGISTICS',name:'물류자재',desc:'부품과 제품을 싣고 보관하고 옮기는 데 쓰는 자재. 적재 하중과 동선에 맞춰 규격을 정합니다.',spec:[['주요 품목','메쉬 파레트, 적재 랙, 슬링벨트 등'],['재질','스틸·도장, 폴리에스터 등'],['규격','표준 사이즈 / 맞춤 제작'],['공급','수량별 납품 · 맞춤 제작 상담']],
+  items:[['lg-mesh','메쉬 파레트'],['lg-rack','적재 랙'],['lg-sling','슬링벨트']]},
+ {id:'pack',en:'PACKAGING',name:'포장자재',desc:'부품 형상에 맞춘 트레이와 완충재로 이송·보관 중 찍힘과 파손을 막습니다.',spec:[['주요 품목','펄프 몰드, 폼 인서트, 진공성형 트레이'],['재질','펄프, PE 폼, PP·PET 등'],['규격','부품 도면·샘플 기준 맞춤'],['공급','샘플 승인 후 양산']],
+  items:[['pk-tray-w','진공성형 트레이'],['pk-tray-y','부품 트레이'],['pk-insert','폼 인서트'],['pk-pulp','펄프 몰드 트레이']]},
+ {id:'mold',en:'PLASTIC MOLDING',name:'플라스틱 성형 제품',desc:'압출·사출로 만드는 튜브, 채널, 프로파일, 시트. 고객사 도면의 단면과 길이에 맞춰 생산·공급합니다.',spec:[['주요 품목','튜브, 채널, 다중 중공 프로파일, 시트'],['재질','PP, PE, ABS 등'],['규격','도면 기준 단면·길이·공차'],['공급','샘플 승인 후 정기 납품']],
+  items:[['pf-tube-key-teal','키 튜브'],['pf-tube-key-or','키 튜브'],['pf-tube-key-g','키 튜브'],['pf-tube-tc','원형 튜브'],['pf-tube-big','대구경 튜브'],['pf-tube-thin','소구경 튜브'],['pf-oval','타원 튜브'],['pf-square','사각 튜브'],['pf-uchannel-lip','U 채널'],['pf-uchannel-g','U 채널'],['pf-uchannel-r','U 채널'],['pf-rib-channel','리브 채널'],['pf-rib-channel2','리브 채널'],['pf-multicell-y','다중 중공 프로파일'],['pf-multicell-p','다중 중공 프로파일'],['pf-multicell-b','다중 중공 프로파일'],['pf-multicell-g','다중 중공 프로파일'],['pf-rail','가이드 레일'],['pf-band','곡면 밴드'],['pf-sheet-p','PP 시트'],['pf-sheet-b','시트']]},
+ {id:'tool',en:'TOOLS',name:'공구류',desc:'설비 설치·유지보수와 중량물 취급에 쓰는 공구와 체결부품을 규격별로 공급합니다.',spec:[['주요 품목','체인블록, 체결부품, 수공구 등'],['재질','탄소강, 스테인리스 등'],['규격','KS·ISO 등 규격품'],['공급','규격별 소분·묶음']],
+  items:[['tl-hoist','체인블록'],['@fast','볼트·너트·와셔']]}
+];
 
-  // process rail fills with scroll
-  var proc=document.getElementById('proc'),fill=document.getElementById('railfill'),steps=proc.querySelectorAll('.step');
-  function rail(){
-    var r=proc.getBoundingClientRect(),vh=window.innerHeight;
-    var p=Math.min(1,Math.max(0,(vh*.8-r.top)/(vh*.6)));
-    fill.style.width=(p*100)+'%';
-    steps.forEach(function(s,i){s.classList.toggle('on',p>=i/(steps.length-1)-.02)});
-  }
-  onScroll();
+/* ---------- three helpers ---------- */
+/* ================= CATALOG ================= */
+var fastURL='';
+function bgFit(img){function go(){try{var c=document.createElement('canvas');c.width=c.height=8;var x=c.getContext('2d');x.drawImage(img,0,0,8,8);var d=x.getImageData(0,0,8,8).data,r=0,g=0,b=0,n=0;[0,7,56,63,3,59].forEach(function(p){r+=d[p*4];g+=d[p*4+1];b+=d[p*4+2];n++});img.parentNode.style.background='rgb('+(r/n|0)+','+(g/n|0)+','+(b/n|0)+')'}catch(e){}}if(img.complete&&img.naturalWidth)go();else img.addEventListener('load',go,{once:true})}
+function src(k){return k==='@fast'?(fastURL||'assets/mark.svg'):'assets/p/'+k+'.jpg'}
+var ctabs=document.getElementById('ctabs'),finfo=document.getElementById('finfo'),fimg=document.getElementById('fimg'),fimgEl=document.getElementById('fimgEl'),fcode=document.getElementById('fcode'),gal=document.getElementById('gal'),curC=0;
+C.forEach(function(c,i){var b=document.createElement('button');b.setAttribute('role','tab');b.innerHTML='<span class="n">'+String(i+1).padStart(2,'0')+' · '+c.en+'</span><span class="t">'+c.name+'</span><span class="c num">'+c.items.length+'</span>';b.onclick=function(){selC(i)};ctabs.appendChild(b)});
+function showItem(ci,k){var c=C[ci],it=c.items[k];fimg.classList.add('swap');setTimeout(function(){fimgEl.src=src(it[0]);bgFit(fimgEl);fimgEl.alt=it[1];fcode.textContent='SC-'+c.id.toUpperCase().slice(0,2)+'-'+String(k+1).padStart(3,'0')+' · '+it[1];fimg.classList.remove('swap')},180);
+ gal.querySelectorAll('.gi').forEach(function(g,j){g.classList.toggle('on',j===k)})}
+function selC(i){curC=i;var c=C[i];ctabs.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-selected',k===i)});
+ finfo.innerHTML='<div class="fade"><span class="cat">'+String(i+1).padStart(2,'0')+' · '+c.en+'</span><h3>'+c.name+'</h3><p>'+c.desc+'</p><div class="spec">'+c.spec.map(function(s){return '<div><span class="k">'+s[0]+'</span><span class="v">'+s[1]+'</span></div>'}).join('')+'</div></div><a class="btn p" href="#contact" style="margin-top:26px">'+c.name+' 견적 문의 <svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>';
+ finfo.querySelector('.btn').onclick=function(){setItem(c.name)};
+ gal.innerHTML='';c.items.forEach(function(it,k){var d=document.createElement('div');d.className='gi';d.style.animationDelay=(k*35)+'ms';d.innerHTML='<div class="th"><img loading="lazy" '+(it[0]==='@fast'?'data-fast ':'')+'alt="'+it[1]+'" src="'+src(it[0])+'"></div><h4>'+it[1]+'</h4><span class="num">SC-'+c.id.toUpperCase().slice(0,2)+'-'+String(k+1).padStart(3,'0')+'</span>';d.onclick=function(){showItem(i,k)};bgFit(d.querySelector('img'));
+  d.onpointermove=function(e){var r=d.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;d.querySelector('img').style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*10)+'deg) scale(1.05)'};
+  d.onpointerleave=function(){d.querySelector('img').style.transform=''};gal.appendChild(d)});
+ showItem(i,0);
+}
+// featured image 3D tilt + idle sway
+var tx=0,ty=0,hov=false;
+fimg.addEventListener('pointermove',function(e){var r=fimg.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5;hov=true;fimg.style.setProperty('--gx',(tx+.5)*100+'%');fimg.style.setProperty('--gy',(ty+.5)*100+'%')});
+fimg.addEventListener('pointerleave',function(){hov=false});
+(function sway(now){requestAnimationFrame(sway);if(fimg.classList.contains('swap'))return;var x=hov?tx:Math.sin(now/2600)*.18,y=hov?ty:Math.cos(now/3400)*.1;if(reduce){x=y=0}
+ fimgEl.style.transform='rotateY('+(x*18)+'deg) rotateX('+(-y*12)+'deg) translateZ(0)'})(0);
+selC(0);
 
+/* ================= inquiry form ================= */
+var form=document.getElementById('inqForm'),btn=document.getElementById('inqBtn'),msg=document.getElementById('inqMsg');
+function setItem(n){var s=document.getElementById('f-item');for(var i=0;i<s.options.length;i++){if(s.options[i].text===n){s.selectedIndex=i;return}}s.selectedIndex=s.options.length-1}
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ var bad=Array.prototype.find.call(form.querySelectorAll('[required]'),function(el){return el.type==='checkbox'?!el.checked:!el.value.trim()});
+ if(bad){msg.textContent=bad.type==='checkbox'?'개인정보 수집·이용에 동의해 주세요.':'필수 항목(*)을 입력해 주세요.';msg.className='msg err';bad.focus();return}
+ var em=form.email.value.trim();
+ if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent='이메일 형식을 확인해 주세요.';msg.className='msg err';form.email.focus();return}
+ var fd=new FormData(form);
+ fd.append('access_key','83d3c29c-e76f-4daa-83a2-3b4f4cc9ee02');fd.append('subject','[수천 홈페이지 문의] '+fd.get('문의유형')+' / '+fd.get('품목')+' - '+fd.get('회사명'));fd.append('from_name','수천 홈페이지');
+ if(!fd.get('email'))fd.delete('email');if(!fd.get('botcheck'))fd.delete('botcheck');
+ btn.disabled=true;msg.textContent='보내는 중…';msg.className='msg';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd})
+  .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false')throw j;return j})})
+  .then(function(){form.reset();msg.textContent='문의가 접수되었습니다. 확인 후 회신드리겠습니다.';msg.className='msg ok'})
+  .catch(function(j){var m=(j&&j.message)?String(j.message):'';msg.textContent='전송되지 않았습니다'+(m?' ('+m+')':'')+'. 잠시 후 다시 시도해 주세요.';msg.className='msg err'})
+  .finally(function(){btn.disabled=false});
+});
+if(!window.THREE){return}
+var T=THREE;
+function M(c,o){o=o||{};return new T.MeshStandardMaterial({color:new T.Color(c).convertSRGBToLinear(),roughness:o.r!=null?o.r:.55,metalness:o.m||0,transparent:!!o.op,opacity:o.op||1})}
+var MAT={
+ navy:M(0x22406E,{r:.62}),blue:M(0x2B5C9A,{r:.58}),black:M(0x2A2D31,{r:.7}),
+ gray:M(0x8C939B,{r:.6}),light:M(0xD9D6CE,{r:.7}),orange:M(0xD8571E,{r:.55}),
+ steel:M(0xB9BEC4,{r:.32,m:.85}),zinc:M(0xA7AFB6,{r:.38,m:.8}),dark:M(0x5E656D,{r:.4,m:.7}),
+ card:M(0xC7AE84,{r:.9}),foam:M(0xE8E6DF,{r:.95}),natural:M(0xEFEDE6,{r:.45})
+};
+function box(w,h,d,m){var g=new T.Mesh(new T.BoxGeometry(w,h,d),m);g.castShadow=g.receiveShadow=true;return g}
+function cyl(rt,rb,h,s,m){var g=new T.Mesh(new T.CylinderGeometry(rt,rb,h,s),m);g.castShadow=g.receiveShadow=true;return g}
+function at(o,x,y,z){o.position.set(x,y,z);return o}
 
-  // inquiry dialog -> email via FormSubmit
-  var dlg=document.getElementById('inq'),form=document.getElementById('inqForm'),btn=document.getElementById('inqBtn'),msg=document.getElementById('inqMsg');
-  function openInq(e){if(!dlg.showModal)return;e.preventDefault();form.hidden=false;document.getElementById('inqBody').hidden=false;document.getElementById('inqDone').hidden=true;msg.textContent='';msg.className='msg';dlg.showModal();setTimeout(function(){document.getElementById('f-co').focus()},50)}
-  document.querySelectorAll('[data-inquiry]').forEach(function(a){a.addEventListener('click',openInq)});
-  dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var bad=Array.prototype.find.call(form.querySelectorAll('[required]'),function(el){return el.type==='checkbox'?!el.checked:!el.value.trim()});
-    if(bad){msg.textContent=bad.type==='checkbox'?'개인정보 수집·이용에 동의해 주세요.':'필수 항목(*)을 입력해 주세요.';msg.className='msg err';bad.focus();return}
-    var em=form.email.value.trim();
-    if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent='이메일 형식을 확인해 주세요.';msg.className='msg err';form.email.focus();return}
-    var fd=new FormData(form);
-    var subj='[수천상사 홈페이지 문의] '+fd.get('문의유형')+' - '+fd.get('회사명');
-    fd.append('access_key','83d3c29c-e76f-4daa-83a2-3b4f4cc9ee02');fd.append('subject',subj);fd.append('from_name','수천상사 홈페이지');if(!fd.get('email'))fd.delete('email');if(!fd.get('botcheck'))fd.delete('botcheck');
-    btn.disabled=true;msg.textContent='보내는 중…';msg.className='msg';
-    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd})
-      .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)==='false')throw j;return j})})
-      .then(function(){form.reset();document.getElementById('inqBody').hidden=true;document.getElementById('inqDone').hidden=false})
-      .catch(function(j){var m=(j&&j.message)?String(j.message):'';
-        if(/activat/i.test(m)){msg.textContent='처음 한 번 메일 인증이 필요합니다. 수신 메일함에서 FormSubmit 인증 메일을 확인해 주세요.';msg.className='msg err';return}
-        msg.textContent='자동 전송이 안 됐습니다'+(m?' ('+m+')':'')+'. 잠시 뒤 다시 시도해 주세요.';msg.className='msg err'})
-      .finally(function(){btn.disabled=false});
+/* plastic pallet: 1.1 x 1.1, height .15 */
+function mkPallet(mat){
+ mat=mat||MAT.navy;var g=new T.Group(),W=1.1;
+ // top deck: slats with gaps
+ for(var i=0;i<7;i++){g.add(at(box(W,.022,.13,mat),0,.138,-0.48+i*.16))}
+ for(var j=0;j<3;j++){g.add(at(box(.12,.02,W,mat),-.49+j*.49,.118,0))}
+ // 9 blocks
+ for(var a=0;a<3;a++)for(var b=0;b<3;b++){var bl=box(.13,.08,.13,mat);g.add(at(bl,-.485+a*.485,.068,-.485+b*.485))}
+ // bottom runners
+ for(var k=0;k<3;k++){g.add(at(box(W,.022,.12,mat),0,.014,-.49+k*.49))}
+ return g;
+}
+/* wire mesh pallet cage */
+function mkMesh(){
+ var g=new T.Group(),W=1.0,D=.8,H=.62,r=.006,m=MAT.zinc,step=.1;
+ function rod(len,axis){var c=cyl(r,r,len,6,m);if(axis==='x')c.rotation.z=Math.PI/2;if(axis==='z')c.rotation.x=Math.PI/2;return c}
+ var y0=.12;
+ // base frame + feet
+ g.add(at(box(W,.04,D,MAT.dark),0,.1,0));
+ [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(p){g.add(at(box(.06,.1,.06,MAT.dark),p[0]*(W/2-.03),.05,p[1]*(D/2-.03)))});
+ // walls
+ var x,y,z;
+ for(y=y0;y<=y0+H+1e-6;y+=step){g.add(at(rod(W,'x'),0,y,D/2));g.add(at(rod(W,'x'),0,y,-D/2));g.add(at(rod(D,'z'),W/2,y,0));g.add(at(rod(D,'z'),-W/2,y,0))}
+ for(x=-W/2;x<=W/2+1e-6;x+=step){g.add(at(rod(H,'y'),x,y0+H/2,D/2));g.add(at(rod(H,'y'),x,y0+H/2,-D/2))}
+ for(z=-D/2+step;z<D/2-1e-6;z+=step){g.add(at(rod(H,'y'),W/2,y0+H/2,z));g.add(at(rod(H,'y'),-W/2,y0+H/2,z))}
+ // corner posts
+ [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(p){g.add(at(box(.035,H+.06,.035,MAT.dark),p[0]*W/2,y0+H/2,p[1]*D/2))});
+ // top rim
+ g.add(at(box(W+.03,.02,.03,MAT.dark),0,y0+H+.02,D/2));g.add(at(box(W+.03,.02,.03,MAT.dark),0,y0+H+.02,-D/2));
+ g.add(at(box(.03,.02,D+.03,MAT.dark),W/2,y0+H+.02,0));g.add(at(box(.03,.02,D+.03,MAT.dark),-W/2,y0+H+.02,0));
+ return g;
+}
+/* pocket tray */
+function mkTray(mat,nx,nz){
+ mat=mat||MAT.black;nx=nx||5;nz=nz||4;var g=new T.Group(),W=.6,D=.4,H=.07,t=.012;
+ g.add(at(box(W,t,D,mat),0,t/2,0));
+ g.add(at(box(W+.03,.012,D+.03,mat),0,H,0).translateY(0));
+ var rim=new T.Group();
+ rim.add(at(box(W+.04,.01,.025,mat),0,H,D/2+.008));rim.add(at(box(W+.04,.01,.025,mat),0,H,-D/2-.008));
+ rim.add(at(box(.025,.01,D+.04,mat),W/2+.008,H,0));rim.add(at(box(.025,.01,D+.04,mat),-W/2-.008,H,0));
+ g.add(rim);g.children[1].visible=false;
+ g.add(at(box(W,H,t,mat),0,H/2,D/2));g.add(at(box(W,H,t,mat),0,H/2,-D/2));
+ g.add(at(box(t,H,D,mat),W/2,H/2,0));g.add(at(box(t,H,D,mat),-W/2,H/2,0));
+ for(var i=1;i<nx;i++)g.add(at(box(.008,H*.85,D,mat),-W/2+i*W/nx,H*.85/2,0));
+ for(var k=1;k<nz;k++)g.add(at(box(W,H*.85,.008,mat),0,H*.85/2,-D/2+k*D/nz));
+ // pocket bottoms (slightly recessed bumps)
+ for(i=0;i<nx;i++)for(k=0;k<nz;k++){var b=box(W/nx*.55,.006,D/nz*.55,mat);g.add(at(b,-W/2+(i+.5)*W/nx,t+.003,-D/2+(k+.5)*D/nz))}
+ return g;
+}
+/* ribbed industrial box */
+function mkBox(mat){
+ mat=mat||MAT.blue;var g=new T.Group(),W=.6,D=.4,H=.32,t=.014;
+ g.add(at(box(W,t,D,mat),0,t/2,0));
+ g.add(at(box(W,H,t,mat),0,H/2,D/2));g.add(at(box(W,H,t,mat),0,H/2,-D/2));
+ g.add(at(box(t,H,D,mat),W/2,H/2,0));g.add(at(box(t,H,D,mat),-W/2,H/2,0));
+ // top lip
+ g.add(at(box(W+.03,.018,.03,mat),0,H,D/2+.008));g.add(at(box(W+.03,.018,.03,mat),0,H,-D/2-.008));
+ g.add(at(box(.03,.018,D+.03,mat),W/2+.008,H,0));g.add(at(box(.03,.018,D+.03,mat),-W/2-.008,H,0));
+ // vertical ribs outside
+ for(var i=0;i<6;i++){var x=-W/2+.06+i*(W-.12)/5;g.add(at(box(.012,H*.9,.012,mat),x,H*.45,D/2+.012));g.add(at(box(.012,H*.9,.012,mat),x,H*.45,-D/2-.012))}
+ for(i=0;i<4;i++){var z=-D/2+.06+i*(D-.12)/3;g.add(at(box(.012,H*.9,.012,mat),W/2+.012,H*.45,z));g.add(at(box(.012,H*.9,.012,mat),-W/2-.012,H*.45,z))}
+ // horizontal belt
+ g.add(at(box(W+.026,.014,.014,mat),0,H*.55,D/2+.012));g.add(at(box(W+.026,.014,.014,mat),0,H*.55,-D/2-.012));
+ // handle slots (dark inserts)
+ var hm=MAT.black;g.add(at(box(.012,.035,.12,hm),W/2+.004,H*.8,0));g.add(at(box(.012,.035,.12,hm),-W/2-.004,H*.8,0));
+ // label plate
+ g.add(at(box(.14,.07,.004,MAT.light),-.16,H*.3,D/2+.02));
+ return g;
+}
+/* corrugated pad stack */
+function mkPad(){
+ var g=new T.Group(),W=.6,D=.4;
+ for(var s=0;s<6;s++){
+  var y=s*.018,pad=new T.Group();
+  pad.add(at(box(W,.004,D,MAT.light),0,y+.002,0));
+  pad.add(at(box(W,.004,D,MAT.light),0,y+.014,0));
+  for(var i=0;i<24;i++){var f=box(.006,.01,D,MAT.foam);pad.add(at(f,-W/2+.012+i*(W-.024)/23,y+.008,0))}
+  pad.rotation.y=(s%2?.012:-.01);g.add(pad);
+ }
+ // foam blocks on top
+ var fm=M(0xF2F1EC,{r:.98});
+ g.add(at(box(.18,.05,.12,fm),-.16,.135,-.08));g.add(at(box(.18,.05,.12,fm),.14,.135,.07));
+ return g;
+}
+/* threaded bolt */
+function thread(len,r,pitch){
+ var turns=len/pitch,pts=[];for(var i=0;i<=turns*24;i++){var a=i/24*Math.PI*2;pts.push(new T.Vector3(Math.cos(a)*r,i/24*pitch,Math.sin(a)*r))}
+ var c=new T.CatmullRomCurve3(pts);var m=new T.Mesh(new T.TubeGeometry(c,Math.round(turns*24),r*.12,5,false),MAT.steel);m.castShadow=true;return m;
+}
+function mkBolt(L){
+ L=L||.42;var g=new T.Group(),r=.045;
+ var head=cyl(.085,.085,.06,6,MAT.steel);head.position.y=L+.03;g.add(head);
+ var cham=cyl(.072,.085,.012,6,MAT.steel);cham.position.y=L+.066;g.add(cham);
+ g.add(at(box(.004,.06,.004,MAT.steel),0,L+.03,0));
+ var wsh=cyl(.1,.1,.008,32,MAT.steel);wsh.position.y=L-.004;g.add(wsh);
+ var sh=cyl(r,r,L,24,MAT.steel);sh.position.y=L/2;g.add(sh);
+ var th=thread(L*.62,r*1.02,.026);g.add(th);
+ return g;
+}
+function mkNut(){
+ var s=new T.Shape();for(var i=0;i<6;i++){var a=i/6*Math.PI*2;var x=Math.cos(a)*.085,y=Math.sin(a)*.085;i?s.lineTo(x,y):s.moveTo(x,y)}s.closePath();
+ var h=new T.Path();h.absarc(0,0,.045,0,Math.PI*2,true);s.holes.push(h);
+ var m=new T.Mesh(new T.ExtrudeGeometry(s,{depth:.06,bevelEnabled:true,bevelSize:.006,bevelThickness:.006,bevelSegments:1,curveSegments:24}),MAT.zinc);
+ m.rotation.x=-Math.PI/2;m.castShadow=m.receiveShadow=true;var g=new T.Group();g.add(m);return g;
+}
+function mkWasher(){
+ var s=new T.Shape();s.absarc(0,0,.09,0,Math.PI*2,false);var h=new T.Path();h.absarc(0,0,.048,0,Math.PI*2,true);s.holes.push(h);
+ var m=new T.Mesh(new T.ExtrudeGeometry(s,{depth:.012,bevelEnabled:false,curveSegments:32}),MAT.steel);m.rotation.x=-Math.PI/2;m.castShadow=m.receiveShadow=true;var g=new T.Group();g.add(m);return g;
+}
+function mkFast(){
+ var g=new T.Group();
+ var b1=mkBolt(.46);b1.rotation.z=Math.PI/2;b1.position.set(-.18,.09,.05);g.add(b1);
+ var b2=mkBolt(.34);b2.position.set(.18,0,-.12);g.add(b2);
+ var b3=mkBolt(.38);b3.rotation.z=Math.PI/2;b3.rotation.y=.6;b3.position.set(-.05,.09,-.2);g.add(b3);
+ [[.25,.1],[.33,-.02],[.06,.22]].forEach(function(p){var n=mkNut();n.position.set(p[0],0,p[1]);n.rotation.y=Math.random()*2;g.add(n)});
+ [[-.05,.24],[.38,.18]].forEach(function(p){var w=mkWasher();w.position.set(p[0],0,p[1]);g.add(w)});
+ return g;
+}
+var MK={pallet:function(){return mkPallet()},mesh:mkMesh,tray:function(){var g=new T.Group();for(var i=0;i<4;i++){var t=mkTray(MAT.black);t.position.y=i*.072;t.rotation.y=(i%2?.02:-.015);g.add(t)}return g},box:function(){var g=new T.Group();var a=mkBox(MAT.blue);g.add(a);var b=mkBox(MAT.blue);b.position.set(0,.335,0);g.add(b);return g},pad:mkPad,fast:mkFast};
+
+function lights(scene,shadowSize){
+ scene.add(new T.HemisphereLight(0xFFFFFF,0xB8B2A6,.75));
+ var d=new T.DirectionalLight(0xFFFFFF,1.15);d.position.set(3.5,6,4);d.castShadow=true;
+ d.shadow.mapSize.set(2048,2048);var s=shadowSize||3;d.shadow.camera.left=-s;d.shadow.camera.right=s;d.shadow.camera.top=s;d.shadow.camera.bottom=-s;d.shadow.bias=-.0004;d.shadow.radius=4;
+ scene.add(d);var f=new T.DirectionalLight(0xDCE6F5,.35);f.position.set(-4,3,-2);scene.add(f);return d;
+}
+function ground(scene,size,showGrid){
+ var g=new T.Mesh(new T.PlaneGeometry(size,size),new T.ShadowMaterial({opacity:.18}));g.rotation.x=-Math.PI/2;g.receiveShadow=true;scene.add(g);
+ if(showGrid){var gr=new T.GridHelper(size,size*4,0xC9C5BB,0xDEDBD3);gr.position.y=.001;gr.material.transparent=true;gr.material.opacity=.55;scene.add(gr)}
+}
+function mkRenderer(cv,alpha){
+ var r=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:alpha!==false,preserveDrawingBuffer:false});
+ r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;
+ r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.05;return r;
+}
+function ease(t){return t<0?0:t>1?1:1-Math.pow(1-t,3)}
+function easeBack(t){t=Math.min(1,Math.max(0,t));var c=1.4;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)}
+
+/* ================= HERO: staged load assembly ================= */
+(function(){
+ var cv=document.getElementById('hero3d');var R=mkRenderer(cv);var S=new T.Scene();
+ var cam=new T.PerspectiveCamera(30,1,.1,50);lights(S,3.2);ground(S,8,true);
+ var root=new T.Group();S.add(root);
+ // items with target positions and drop order
+ var items=[];
+ function add(obj,x,y,z,ry,delay,label){obj.userData={tx:x,ty:y,tz:z,ry:ry||0,d:delay,label:label};obj.position.set(x,y+2.4,z);obj.rotation.y=(ry||0)+.6;obj.visible=false;root.add(obj);items.push(obj)}
+ // main pallet with boxes
+ add(mkPallet(MAT.navy),-.15,0,0,0,0,'플라스틱 파레트 적치');
+ var bx=[[-.43,.29],[.18,.29],[-.43,-.18],[.18,-.18]];
+ bx.forEach(function(p,i){add(mkBox(MAT.blue),p[0]+.14,.15,p[1],0,.35+i*.16,'산업용 박스 적재')});
+ add(mkBox(MAT.blue),-.29+.14-.02,.485,.06,0,1.05,'산업용 박스 2단 적재');
+ // trays stack on pad on top
+ var pad=mkPad();pad.scale.setScalar(.9);add(pad,.32,.485,-.02,0,1.3,'완충 패드 간지');
+ for(var i=0;i<3;i++){var tr=mkTray(MAT.black);tr.scale.setScalar(.9);add(tr,.32,.605+i*.066,-.02,0,1.55+i*.15,'트레이 적층')}
+ // mesh pallet behind
+ add(mkMesh(),1.05,0,-.95,-.35,1.9,'메쉬 파레트 배치');
+ // spare pallets stack
+ var sp1=mkPallet(MAT.black);add(sp1,-1.3,0,-.7,.25,2.2,'예비 파레트');
+ var sp2=mkPallet(MAT.black);add(sp2,-1.3,.155,-.7,.22,2.35,'예비 파레트');
+ // fasteners on floor
+ var f=mkFast();f.scale.setScalar(.9);add(f,.95,0,.6,0,2.6,'체결부품 준비');
+ var total=3.3,t0=performance.now(),last='';
+ var bar=document.getElementById('plateBar'),pt=document.getElementById('plateT');
+ var mx=0,my=0;cv.parentNode.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5});
+ function size(){var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+ size();addEventListener('resize',size);
+ var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+ function frame(now){
+  requestAnimationFrame(frame);if(!vis)return;
+  var t=reduce?99:(now-t0)/1000-.3;
+  items.forEach(function(o){var u=o.userData,k=(t-u.d)/.55;o.visible=k>0;var e=easeBack(k);
+   o.position.set(u.tx,u.ty+(1-ease(k))*2.4,u.tz);o.rotation.y=u.ry+(1-ease(k))*.6;
+   if(k>0&&k<1.2&&u.label!==last&&k<.5){last=u.label;pt.textContent=u.label}
   });
+  var p=Math.min(1,t/total);bar.style.width=(p*100)+'%';
+  if(p>=1&&last!=='done'){last='done';pt.textContent='적재 구성 완료';}
+  // slow orbit + parallax
+  var a=-.5+(reduce?0:Math.sin(now/9000)*.16)+mx*.22,rad=5.3;
+  cam.position.set(Math.sin(a)*rad,2.55-my*.4,Math.cos(a)*rad);cam.lookAt(-.1,.28,-.15);
+  R.render(S,cam);
+ }
+ requestAnimationFrame(frame);
+})();
 
-  // 3D tubes
-  var canvas=document.getElementById('scene');
-  if(!window.THREE){return}
-  var renderer;
-  try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true})}catch(e){return}
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
-  renderer.outputEncoding=THREE.sRGBEncoding;
-  var scene=new THREE.Scene();
-  scene.fog=new THREE.Fog(0x050E1C,14,34);
-  var cam=new THREE.PerspectiveCamera(36,1,.1,100);
-  cam.position.set(0,0,18);
 
-  scene.add(new THREE.HemisphereLight(0xBFD6FF,0x050E1C,.7));
-  var k=new THREE.DirectionalLight(0xffffff,1.1);k.position.set(5,8,10);scene.add(k);
-  var c1=new THREE.PointLight(0x2F6BFF,2.4,40);c1.position.set(-6,-4,6);scene.add(c1);
-  var c2=new THREE.PointLight(0x62D2FF,1.8,40);c2.position.set(8,5,4);scene.add(c2);
-
-  var outerMat=new THREE.MeshPhysicalMaterial({color:0xE6EEFF,metalness:.15,roughness:.18,clearcoat:1,clearcoatRoughness:.1,transparent:true,opacity:.82,side:THREE.FrontSide});
-  var innerMat=new THREE.MeshStandardMaterial({color:0x1E4FD8,metalness:.2,roughness:.35,side:THREE.BackSide});
-  var navyMat=new THREE.MeshPhysicalMaterial({color:0x0B3A66,metalness:.4,roughness:.25,clearcoat:1});
-
-  var group=new THREE.Group();scene.add(group);
-  var tubes=[];
-  function tube(r,len,mat){
-    var g=new THREE.Group();
-    var thick=r*.16;
-    var o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,48,1,true),mat||outerMat);
-    var i=new THREE.Mesh(new THREE.CylinderGeometry(r-thick,r-thick,len,48,1,true),innerMat);
-    var ringG=new THREE.RingGeometry(r-thick,r,48);
-    var e1=new THREE.Mesh(ringG,mat||outerMat);e1.rotation.x=-Math.PI/2;e1.position.y=len/2;
-    var e2=new THREE.Mesh(ringG,mat||outerMat);e2.rotation.x=Math.PI/2;e2.position.y=-len/2;
-    g.add(o,i,e1,e2);return g;
-  }
-  var rnd=function(a,b){return a+Math.random()*(b-a)};
-  var N=window.innerWidth<700?14:20;
-  for(var n=0;n<N;n++){
-    var r=rnd(.28,.75),len=rnd(3.2,7.5);
-    var t=tube(r,len,n%5===0?navyMat:null);
-    t.position.set(rnd(1.5,9.5),rnd(-5.5,5.5),rnd(-10,1));
-    t.rotation.set(rnd(-.4,.4),rnd(0,Math.PI),Math.PI/2.6+rnd(-.25,.25));
-    t.userData={sp:rnd(.15,.45),ph:rnd(0,6.28),amp:rnd(.15,.45),rs:rnd(-.12,.12),y0:t.position.y};
-    group.add(t);tubes.push(t);
-  }
-
-  var mx=0,my=0,tx=0,ty=0;
-  window.addEventListener('pointermove',function(e){tx=(e.clientX/window.innerWidth-.5);ty=(e.clientY/window.innerHeight-.5)},{passive:true});
-
-  function size(){
-    var w=canvas.clientWidth,h=canvas.clientHeight;
-    renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
-    group.position.x=w<1080?-4.5:1.2;group.position.y=w<1080?2.6:0;
-  }
-  window.addEventListener('resize',size);size();
-
-  var visible=true;
-  new IntersectionObserver(function(es){visible=es[0].isIntersecting}).observe(canvas);
-  var clock=new THREE.Clock();
-  function loop(){
-    requestAnimationFrame(loop);
-    if(!visible)return;
-    var t=clock.getElapsedTime();
-    mx+=(tx-mx)*.04;my+=(ty-my)*.04;
-    group.rotation.y=mx*.35+(reduce?0:Math.sin(t*.12)*.12);
-    group.rotation.x=my*.2;
-    if(!reduce){tubes.forEach(function(m){var u=m.userData;m.position.y=u.y0+Math.sin(t*u.sp+u.ph)*u.amp;m.rotation.y+=u.rs*.01})}
-    renderer.render(scene,cam);
-  }
-  loop();
+try{(function(){
+ var c=document.createElement('canvas'),r=new T.WebGLRenderer({canvas:c,antialias:true,alpha:true,preserveDrawingBuffer:true});
+ r.setPixelRatio(1);r.setSize(960,640,false);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.outputEncoding=T.sRGBEncoding;r.toneMapping=T.ACESFilmicToneMapping;
+ var s=new T.Scene();lights(s,1.6);ground(s,6,false);var cm=new T.PerspectiveCamera(26,1.5,.05,40);
+ var m=mkFast(),b=new T.Box3().setFromObject(m),ce=b.getCenter(new T.Vector3());m.position.x-=ce.x;m.position.z-=ce.z;m.position.y-=b.min.y;m.rotation.y=.5;s.add(m);
+ cm.position.set(.75,.9,1.25);cm.lookAt(0,.05,0);r.render(s,cm);fastURL=c.toDataURL('image/png');r.dispose();
+})()}catch(e){}
+document.querySelectorAll('img[data-fast]').forEach(function(i){i.src=fastURL});
 })();
 </script>
 </body>
