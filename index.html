@@ -37,8 +37,9 @@ img{display:block;max-width:100%}
 header{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo{display:flex;align-items:center;gap:12px}
-.logo .mk{width:38px;height:38px;background:var(--navy);display:grid;place-items:center}
-.logo .mk svg{width:22px;height:22px}
+.logo .mk{width:42px;height:42px;display:block}
+.logo .mk svg{width:42px;height:42px;display:block;transition:transform .6s cubic-bezier(.2,.7,.1,1)}
+.logo:hover .mk svg{transform:rotate(60deg)}
 .logo b{display:block;font-size:22px;font-weight:800;letter-spacing:.02em;color:var(--navy);line-height:1}
 .logo small{display:block;font-size:10.5px;letter-spacing:.18em;color:var(--mute);margin-top:4px;font-weight:600}
 nav ul{display:flex;list-style:none;gap:2px;align-items:center}
@@ -242,10 +243,146 @@ footer .fr{text-align:right}
   footer .fr{text-align:left}
   .stage .plate,.coord{display:none}.ctabs .n{display:none}
 }
+
+/* ===== upgrade v3 ===== */
+.prog{position:fixed;left:0;top:0;height:3px;width:0;background:var(--accent);z-index:60;transition:width .1s linear}
+nav a.on{color:var(--navy)}nav a.on::after{transform:scaleX(1)}
+.about2{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.about2 .big{font-size:clamp(20px,2vw,25px);line-height:1.55;color:var(--navy);font-weight:700;letter-spacing:-.015em;margin-bottom:22px}
+.about2 .body p{color:var(--steel);font-size:16px}.about2 .body p+p{margin-top:14px}
+.sign{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:11.5px;letter-spacing:.22em;color:var(--mute);font-weight:700}
+.sign i{width:40px;height:1px;background:var(--line2)}
+.mosaic{position:relative;height:500px}
+.mosaic figure{position:absolute;overflow:hidden;background:#E9E7E1;border:1px solid var(--line);box-shadow:0 24px 40px -24px rgba(19,41,75,.35);will-change:transform}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.mosaic figure:hover img{transform:scale(1.07)}
+.mosaic figcaption{position:absolute;left:0;bottom:0;background:var(--navy);color:#fff;font-size:10px;letter-spacing:.16em;font-weight:700;padding:5px 9px}
+.mosaic .m1{left:0;top:0;width:48%;height:60%}
+.mosaic .m2{left:52%;top:0;width:48%;height:38%}
+.mosaic .m3{left:52%;top:42%;width:28%;height:58%}
+.mosaic .m5{left:83%;top:42%;width:17%;height:58%}
+.mosaic .m4{left:0;top:64%;width:48%;height:36%}
+.mosaic figure:nth-child(3) figcaption,.mosaic figure:nth-child(5) figcaption{background:var(--accent)}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);margin-top:88px;border-top:2px solid var(--navy)}
+.pl{padding:30px 24px 32px;border-right:1px solid var(--line);position:relative;transition:background .3s}
+.pl:last-child{border-right:0}
+.pl:hover{background:#fff}
+.pl .pn{position:absolute;right:20px;top:22px;font-size:42px;font-weight:800;color:transparent;-webkit-text-stroke:1px var(--line2);line-height:1}
+.pl svg{width:40px;height:40px;fill:none;stroke:var(--navy);stroke-width:1.6;margin-bottom:18px;transition:stroke .3s,transform .4s}
+.pl:hover svg{stroke:var(--accent);transform:translateY(-3px)}
+.pl b{display:block;font-size:17.5px;color:var(--navy);margin-bottom:6px}
+.pl p{font-size:14px;color:var(--sub)}
+.pl::after{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--accent);transition:width .5s}
+.pl:hover::after{width:100%}
+.cocard{margin-top:56px;display:grid;grid-template-columns:240px 1fr;background:#fff;border:1px solid var(--line)}
+.cohead{background:var(--navy);color:#fff;padding:30px 26px;display:flex;flex-direction:column;justify-content:space-between;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 2px,transparent 2px 12px)}
+.cohead span{font-size:11px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+.cohead b{font-size:24px;margin-top:40px}
+.cobody{display:grid;grid-template-columns:1fr 1fr}
+.cobody div{display:grid;grid-template-columns:120px 1fr;padding:16px 22px;border-bottom:1px solid var(--line);border-left:1px solid var(--line);font-size:14.5px}
+.cobody div:nth-last-child(-n+2){border-bottom:0}
+.cobody .k{color:var(--mute);font-weight:600}.cobody .v{font-weight:600}
+/* timeline */
+.tl{border-top:2px solid var(--navy);background:#fff;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:46px 34px 34px;position:relative}
+.track{position:relative;height:4px;background:var(--paper2);margin:0 calc(10% - 12px) 0}
+.track i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--accent);transition:width .9s cubic-bezier(.4,.1,.2,1)}
+.truck{position:absolute;top:-30px;left:0;width:40px;height:24px;transform:translateX(-50%);transition:left .9s cubic-bezier(.4,.1,.2,1)}
+.nodes{display:grid;grid-template-columns:repeat(5,1fr);margin-top:-20px}
+.node{all:unset;cursor:pointer;text-align:center;padding:0 6px}
+.node .c{width:36px;height:36px;border-radius:50%;margin:0 auto;background:#fff;border:2px solid var(--line2);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--mute);transition:all .35s}
+.node b{display:block;margin-top:12px;font-size:15.5px;color:var(--steel);transition:color .3s}
+.node small{display:block;font-size:11px;letter-spacing:.12em;color:var(--mute);font-weight:700;margin-top:2px}
+.node.done .c{border-color:var(--navy);background:var(--navy);color:#fff}
+.node.on .c{border-color:var(--accent);background:var(--accent);color:#fff;box-shadow:0 0 0 7px rgba(216,87,30,.15);transform:scale(1.12)}
+.node.on b{color:var(--navy)}
+.tlpanel{margin-top:34px;display:grid;grid-template-columns:200px 1fr 1fr;gap:28px;border-top:1px solid var(--line);padding-top:26px;min-height:130px}
+.tlpanel .big{font-size:64px;font-weight:800;color:var(--navy);line-height:.9;letter-spacing:-.03em}
+.tlpanel .big small{display:block;font-size:12px;letter-spacing:.16em;color:var(--accent);margin-top:12px}
+.tlpanel h4{font-size:20px;color:var(--navy);margin-bottom:8px}
+.tlpanel p{color:var(--sub);font-size:15px}
+.tlpanel ul{list-style:none;font-size:14.5px;color:var(--steel)}
+.tlpanel li{padding:7px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px}
+.tlpanel li::before{content:"✓";color:var(--accent);font-weight:800}
+.terms div{transition:background .3s,transform .3s}
+.terms div:hover{background:var(--paper)}
+.terms div:hover svg{stroke:var(--accent)}
+.terms svg{transition:stroke .3s}
+/* quality */
+.qgrid2{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start}
+.insp{background:var(--paper);border:1px solid var(--line)}
+.ihead{display:flex;justify-content:space-between;padding:12px 18px;background:var(--navy);color:#fff;font-size:11.5px;letter-spacing:.14em;font-weight:700}
+#istamp{color:var(--accent);transition:color .3s}
+#istamp.pass{color:#7BE0A3}
+.ifig{position:relative;aspect-ratio:3/2;overflow:hidden;background:#ECE9E5}
+.ifig img{width:100%;height:100%;object-fit:cover}
+.dim{position:absolute;inset:0;width:100%;height:100%}
+.dim .ln,.dim .tk{fill:none;stroke:#13294B;stroke-width:2;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.4s ease}
+.dim .tk{stroke:var(--accent)}
+.insp.go .dim .ln,.insp.go .dim .tk{stroke-dashoffset:0}
+.insp.go .dim .b{transition-delay:.5s}.insp.go .dim .c{transition-delay:.9s}
+.tag{position:absolute;background:#13294B;color:#fff;font-size:12px;padding:4px 9px;font-weight:700;opacity:0;transform:translateY(6px);transition:all .5s}
+.tag.t1{left:56%;top:52%}.tag.t2{left:30%;top:86%}.tag.t3{right:2%;top:16%}
+.insp.go .tag{opacity:1;transform:none}.insp.go .t1{transition-delay:1s}.insp.go .t2{transition-delay:1.3s}.insp.go .t3{transition-delay:1.6s}
+.ilist{list-style:none}
+.ilist li{display:grid;grid-template-columns:96px 1fr 44px;align-items:center;padding:13px 18px;border-top:1px solid var(--line);font-size:14px;background:#fff}
+.ilist span{font-weight:700;color:var(--navy)}.ilist em{font-style:normal;color:var(--sub)}
+.ilist .ok{justify-self:end;font-size:11px;letter-spacing:.1em;padding:3px 7px;border:1px solid var(--line2);color:var(--mute);transition:all .4s}
+.ilist li.pass .ok{background:#1E7B45;border-color:#1E7B45;color:#fff}
+.qside{display:flex;flex-direction:column;gap:0;border-top:2px solid var(--navy)}
+.qstep{padding:26px 4px 26px;border-bottom:1px solid var(--line)}
+.qstep span{font-size:11.5px;color:var(--accent);font-weight:800;letter-spacing:.14em}
+.qstep b{display:block;font-size:19px;color:var(--navy);margin:6px 0}
+.qstep p{color:var(--sub);font-size:15px}
+.ind2{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:64px}
+.ind2 div{position:relative;min-height:230px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#13294B}
+.ind2 div::before{content:"";position:absolute;inset:0;background:var(--img) center/cover;transition:transform 1s cubic-bezier(.2,.7,.1,1)}
+.ind2 div::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,29,54,0) 20%,rgba(13,29,54,.92) 100%)}
+.ind2 div:hover::before{transform:scale(1.08)}
+.ind2 i,.ind2 b,.ind2 span{position:relative;z-index:1}
+.ind2 i{font-style:normal;font-size:11px;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.ind2 b{font-size:19px;margin:4px 0}
+.ind2 span{font-size:13.5px;color:#C9D3E0}
+/* contact steps */
+.csteps{list-style:none;margin-top:30px;border-top:1px solid rgba(255,255,255,.14)}
+.csteps li{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.csteps li>span{font-size:13px;font-weight:800;color:var(--accent);min-width:26px;padding-top:2px}
+.csteps b{display:block;font-size:16.5px;margin-bottom:3px}
+.csteps p{color:#AFBCCD;font-size:14px}
+/* footer */
+footer{padding:56px 0 0}
+.fgrid{display:grid!important;grid-template-columns:1.6fr 1fr 1.2fr;gap:40px}
+.flogo b{color:#fff!important}footer .mk svg>path:first-child{fill:#22447A}.flogo small{color:#6E80A0}
+.fl p{margin-top:16px;line-height:1.85}
+.fc{display:flex;flex-direction:column;gap:8px}
+.fc b{color:#fff;font-size:13px;letter-spacing:.08em;margin-bottom:6px}
+.fc a{color:#8796AB;transition:color .2s}.fc a:hover{color:#fff}
+.fbot{display:flex!important;justify-content:space-between;border-top:1px solid #1D2B44;margin-top:40px;padding-top:18px;padding-bottom:22px}
+.totop{color:#C9D3E0}
+@media (max-width:1024px){
+  .about2,.qgrid2{grid-template-columns:1fr;gap:40px}
+  .mosaic{height:420px}
+  .pillars{grid-template-columns:1fr 1fr}.pl:nth-child(2){border-right:0}.pl:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .cocard{grid-template-columns:1fr}.cohead b{margin-top:10px}
+  .tlpanel{grid-template-columns:1fr 1fr}.tlpanel .big{grid-column:1/-1}
+  .ind2{grid-template-columns:1fr 1fr}
+  .fgrid{grid-template-columns:1fr 1fr}.fl{grid-column:1/-1}
+}
+@media (max-width:620px){
+  .mosaic{height:340px}
+  .pillars,.cobody{grid-template-columns:1fr}.pl{border-right:0;border-bottom:1px solid var(--line)}
+  .cobody div{border-left:0;grid-template-columns:110px 1fr}.cobody div:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .tl{padding:36px 14px 24px}.node b{font-size:12.5px}.node small{display:none}.node .c{width:30px;height:30px}
+  .tlpanel{grid-template-columns:1fr}.tlpanel .big{font-size:46px}
+  .ilist li{grid-template-columns:80px 1fr 40px;padding:12px}
+  .ind2{grid-template-columns:1fr}.ind2 div{min-height:180px}
+  .fgrid{grid-template-columns:1fr}
+}
+
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body id="top">
+<div class="prog" id="prog"></div>
 
 <div class="util"><div class="wrap">
   <div><span>B2B 산업용 부자재 공급</span><span>사업자등록번호 778-09-03291</span></div>
@@ -255,8 +392,9 @@ footer .fr{text-align:right}
 <header>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="수천 처음으로">
-      <span class="mk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M3 6h18v3H3zM3 10.5h18v3H3zM3 15h18v3H3z" opacity=".25"/><path fill="#fff" d="M3 6h7v12H3z"/><path fill="#D8571E" d="M14 15h7v3h-7z"/></svg></span>
-      <span><b>수천</b><small>INDUSTRIAL SUPPLY</small></span>
+      <span class="mk"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 2.5 42.6 13.25v21.5L24 45.5 5.4 34.75v-21.5z" fill="#13294B"/><path d="M24 7.2 38.5 15.6v16.8L24 40.8 9.5 32.4V15.6z" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/><path d="M31.5 15.5H17v8.5h14v8.5H16.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter"/><rect x="13.2" y="30.7" width="5.4" height="3.6" fill="#D8571E"/><rect x="29.6" y="13.7" width="3.6" height="3.6" fill="#D8571E" opacity="0"/></svg>
+</span>
+      <span><b>수천</b><small>SUCHEON · INDUSTRIAL SUPPLY</small></span>
     </a>
     <nav id="gnb">
       <button class="menu" aria-label="메뉴" onclick="this.parentNode.classList.toggle('open')"><svg viewBox="0 0 24 24" width="24" height="24" stroke="#13294B" stroke-width="2" fill="none"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -310,16 +448,35 @@ footer .fr{text-align:right}
       <div class="no">01 회사소개<small>ABOUT</small></div>
       <div><h2>현장의 부자재 조달을<br>단순하고 정확하게</h2></div>
     </div>
-    <div class="about">
+    <div class="about2">
       <div class="body rv">
+        <p class="big">작은 소모 자재 하나가 라인을 멈추게 할 수 있습니다.<br>수천은 그 작은 것들을 책임집니다.</p>
         <p>수천은 제조 현장에서 매일 쓰이는 산업용 부자재를 공급하는 B2B 전문 업체입니다. 작업자를 보호하고, 부품을 담고·싣고·옮기고, 설비를 유지하는 데 필요한 자재를 고객사 사양에 맞춰 찾고 공급합니다.</p>
-        <p>품목마다 검증된 공급처와 함께 일하며, 수천은 규격 확인·샘플 승인·발주·납품 일정·정산을 책임지고 관리합니다. 고객사는 여러 공급처를 따로 챙길 필요 없이 수천 한 곳과 이야기하면 됩니다.</p>
-        <p>작은 소모 자재 하나도 라인을 멈추게 할 수 있다는 것을 알기에, 약속한 수량과 일정을 지키는 것을 가장 중요한 원칙으로 삼습니다.</p>
+        <p>품목마다 검증된 공급처와 함께 일하며, 규격 확인부터 샘플 승인, 발주, 납품 일정, 정산까지 수천이 한 창구에서 관리합니다.</p>
+        <div class="sign"><span class="num">SUCHEON</span><i></i><span>INDUSTRIAL SUPPLY</span></div>
       </div>
-      <div class="spec rv">
+      <div class="mosaic rv" id="mosaic" aria-hidden="true">
+        <figure class="m1" data-sp="-.06"><img src="assets/p/lg-mesh.jpg" alt=""><figcaption>LOGISTICS</figcaption></figure>
+        <figure class="m2" data-sp=".05"><img src="assets/p/pk-tray-y.jpg" alt=""><figcaption>PACKAGING</figcaption></figure>
+        <figure class="m3" data-sp="-.03"><img src="assets/p/sf-earmuff.jpg" alt=""><figcaption>SAFETY</figcaption></figure>
+        <figure class="m4" data-sp=".08"><img src="assets/p/pf-multicell-b.jpg" alt=""><figcaption>MOLDING</figcaption></figure>
+        <figure class="m5" data-sp="-.07"><img src="assets/p/tl-hoist.jpg" alt=""><figcaption>TOOLS</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="pl rv"><span class="pn num">01</span><svg viewBox="0 0 40 40"><path d="M6 12h28v20H6z"/><path d="M6 18h28M14 12V8h12v4"/></svg><b>한 창구 통합 관리</b><p>5개 분야 자재를 하나의 발주·정산 창구로 묶어 담당자의 관리 부담을 줄입니다.</p></div>
+      <div class="pl rv"><span class="pn num">02</span><svg viewBox="0 0 40 40"><path d="M8 32V14l12-7 12 7v18"/><path d="M15 32V21h10v11"/></svg><b>사양 맞춤 소싱</b><p>도면·샘플을 기준으로 규격과 재질이 맞는 제품을 찾아 제안합니다.</p></div>
+      <div class="pl rv"><span class="pn num">03</span><svg viewBox="0 0 40 40"><rect x="7" y="9" width="26" height="24"/><path d="M7 16h26M14 5v7M26 5v7M13 23l4 4 9-9"/></svg><b>약속한 일정 준수</b><p>주 단위 납품 계획을 세우고 실적을 기록해 일정 공백을 막습니다.</p></div>
+      <div class="pl rv"><span class="pn num">04</span><svg viewBox="0 0 40 40"><path d="M10 5h14l7 7v23H10z"/><path d="M24 5v7h7M15 20h12M15 26h12"/></svg><b>투명한 거래</b><p>전자세금계산서와 납품 실적 기준으로 매월 명확하게 정산합니다.</p></div>
+    </div>
+
+    <div class="cocard rv">
+      <div class="cohead"><span class="num">COMPANY PROFILE</span><b>회사 개요</b></div>
+      <div class="cobody">
         <div><span class="k">상호</span><span class="v">수천 (SUCHEON)</span></div>
         <div><span class="k">사업 분야</span><span class="v">산업용 부자재 도매 · B2B 공급</span></div>
-        <div><span class="k">주요 품목</span><span class="v">안전 보호구, 물류자재, 포장자재, 플라스틱 성형 제품, 공구류</span></div>
+        <div><span class="k">취급 분야</span><span class="v">안전 보호구 · 물류자재 · 포장자재 · 플라스틱 성형 제품 · 공구류</span></div>
         <div><span class="k">공급 방식</span><span class="v">정기 납품 · 맞춤 공급</span></div>
         <div><span class="k">거래 형태</span><span class="v">기업 간 거래 (전자세금계산서 발행)</span></div>
         <div><span class="k">사업자등록번호</span><span class="v num">778-09-03291</span></div>
@@ -348,14 +505,12 @@ footer .fr{text-align:right}
   <div class="wrap">
     <div class="shead rv">
       <div class="no">03 공급방식<small>SUPPLY</small></div>
-      <div><h2>문의에서 정기 납품까지,<br>정해진 절차로 진행합니다</h2></div>
+      <div><h2>문의에서 정기 납품까지,<br>정해진 절차로 진행합니다</h2><p>각 단계를 눌러 자세한 내용을 확인할 수 있습니다.</p></div>
     </div>
-    <div class="flow rv">
-      <div class="st"><span class="sn num">01</span><h4>문의·사양 확인</h4><p>품목, 수량, 도면·샘플, 희망 일정을 확인합니다.</p></div>
-      <div class="st"><span class="sn num">02</span><h4>견적·샘플</h4><p>조건에 맞는 견적과 샘플을 제출합니다.</p></div>
-      <div class="st"><span class="sn num">03</span><h4>품질 승인</h4><p>치수·재질·외관을 고객사 기준으로 승인받습니다.</p></div>
-      <div class="st"><span class="sn num">04</span><h4>양산·정기 납품</h4><p>승인 사양 그대로 생산해 주 단위로 현장에 납품합니다.</p></div>
-      <div class="st"><span class="sn num">05</span><h4>월 마감·정산</h4><p>납품 실적 기준으로 전자세금계산서를 발행합니다.</p></div>
+    <div class="tl rv" id="tl">
+      <div class="track"><i id="tlFill"></i><span class="truck" id="truck"><svg viewBox="0 0 40 24"><path d="M2 4h22v14H2zM24 9h8l5 5v4H24z" fill="#13294B"/><circle cx="9" cy="19" r="3" fill="#D8571E"/><circle cx="30" cy="19" r="3" fill="#D8571E"/></svg></span></div>
+      <div class="nodes" id="tlNodes"></div>
+      <div class="tlpanel" id="tlPanel"></div>
     </div>
     <div class="terms rv">
       <div><svg viewBox="0 0 32 32"><path d="M4 22h17V9H4zM21 14h5l3 4v4h-8"/><circle cx="9" cy="24" r="2.5"/><circle cx="25" cy="24" r="2.5"/></svg><b>도착지 기준 단가</b><span>포장·운송 조건을 포함한 단가로 명확하게 제시</span></div>
@@ -372,26 +527,39 @@ footer .fr{text-align:right}
       <div class="no">04 품질관리<small>QUALITY</small></div>
       <div><h2>승인된 사양 그대로,<br>매번 같은 품질로</h2></div>
     </div>
-    <div class="qgrid">
-      <table class="qtable rv">
-        <thead><tr><th>관리 항목</th><th>확인 내용</th></tr></thead>
-        <tbody>
-          <tr><th>치수·공차</th><td>고객사 도면 기준 치수와 허용 오차 확인</td></tr>
-          <tr><th>재질</th><td>지정 재질 사용 여부 확인, 변경 시 사전 승인</td></tr>
-          <tr><th>샘플 승인</th><td>양산 전 샘플 제출 및 고객사 승인 후 생산</td></tr>
-          <tr><th>포장 사양</th><td>박스 규격·입수·라벨 등 납품 포장 기준 준수</td></tr>
-          <tr><th>불량 대응</th><td>문제 발생 시 원인 확인 및 개선 조치</td></tr>
-        </tbody>
-      </table>
-      <div class="rv">
-        <p style="color:var(--sub);margin-bottom:18px">이런 현장에 맞는 부자재를 공급합니다.</p>
-        <div class="ind">
-          <div><i>AUTOMOTIVE</i><b>자동차 부품</b><span>부품 보호용 성형 제품, 트레이, 물류자재</span></div>
-          <div><i>MACHINERY</i><b>기계·베어링</b><span>정밀 부품 포장재, 공구·체결부품</span></div>
-          <div><i>ELECTRONICS</i><b>전기·전자</b><span>공정 간 이송 트레이, 완충재</span></div>
-          <div><i>LOGISTICS</i><b>물류·보관</b><span>메쉬 파레트, 적재 랙, 슬링벨트, 보호구</span></div>
+    <div class="qgrid2">
+      <div class="insp rv" id="insp">
+        <div class="ihead"><span class="num">INSPECTION SHEET · 예시</span><span class="num" id="istamp">CHECKING…</span></div>
+        <div class="ifig">
+          <img src="assets/p/pf-uchannel-r.jpg" alt="치수 확인 예시 이미지">
+          <svg class="dim" viewBox="0 0 640 427" preserveAspectRatio="none" aria-hidden="true">
+            <g class="d1"><path d="M265 560" /><path class="ln" d="M262 640 L262 640"/></g>
+            <path class="ln a" d="M268 352 L560 180"/><path class="tk" d="M262 345 l12 14 M554 173 l12 14"/>
+            <path class="ln b" d="M268 352 L268 395 M330 360 L330 395 M262 388 L336 388"/>
+            <path class="ln c" d="M560 180 L600 180 M560 120 L600 120 M592 114 L592 186"/>
+          </svg>
+          <span class="tag t1 num">L 300.0 ±0.5</span>
+          <span class="tag t2 num">W 24.0 ±0.1</span>
+          <span class="tag t3 num">H 18.0 ±0.1</span>
         </div>
+        <ul class="ilist" id="ilist">
+          <li><span>치수·공차</span><em>도면 기준 치수와 허용 오차 확인</em><b class="ok">OK</b></li>
+          <li><span>재질</span><em>지정 재질 사용, 변경 시 사전 승인</em><b class="ok">OK</b></li>
+          <li><span>외관</span><em>변형·이물·색상 편차 확인</em><b class="ok">OK</b></li>
+          <li><span>포장 사양</span><em>박스 규격·입수·라벨 기준 준수</em><b class="ok">OK</b></li>
+        </ul>
       </div>
+      <div class="qside">
+        <div class="qstep rv"><span class="num">STEP 01</span><b>샘플 승인 후 양산</b><p>양산 전 샘플을 제출하고 고객사 승인을 받은 사양으로만 생산합니다.</p></div>
+        <div class="qstep rv"><span class="num">STEP 02</span><b>사양 변경 사전 협의</b><p>재질·규격·포장이 바뀌는 경우 반드시 고객사와 먼저 협의합니다.</p></div>
+        <div class="qstep rv"><span class="num">STEP 03</span><b>불량 발생 시 즉시 대응</b><p>원인을 확인하고 대체 수량과 개선 조치를 함께 안내합니다.</p></div>
+      </div>
+    </div>
+    <div class="ind2">
+      <div class="rv" style="--img:url(assets/p/pk-tray-w.jpg)"><i>AUTOMOTIVE</i><b>자동차 부품</b><span>부품 보호용 성형 제품, 트레이, 물류자재</span></div>
+      <div class="rv" style="--img:url(assets/p/pf-tube-key-teal.jpg)"><i>MACHINERY</i><b>기계·베어링</b><span>정밀 부품 포장재, 공구·체결부품</span></div>
+      <div class="rv" style="--img:url(assets/p/pk-insert.jpg)"><i>ELECTRONICS</i><b>전기·전자</b><span>공정 간 이송 트레이, 완충재</span></div>
+      <div class="rv" style="--img:url(assets/p/lg-rack.jpg)"><i>LOGISTICS</i><b>물류·보관</b><span>메쉬 파레트, 적재 랙, 슬링벨트, 보호구</span></div>
     </div>
   </div>
 </section>
@@ -401,12 +569,12 @@ footer .fr{text-align:right}
     <div class="rv">
       <span class="no">05 견적문의 · CONTACT</span>
       <h2>필요한 자재와 수량을<br>알려 주세요</h2>
-      <p class="lead">남겨 주신 내용을 확인한 뒤 담당자가 회신드립니다.</p>
-      <ul class="chk">
-        <li>도면이나 샘플 사진이 있으면 더 정확한 견적이 가능합니다.</li>
-        <li>월 예상 사용량과 납품 장소를 함께 적어 주세요.</li>
-        <li>정기 납품 및 신규 품목 소싱 상담도 가능합니다.</li>
-      </ul>
+      <p class="lead">남겨 주신 내용을 확인한 뒤 담당자가 순서대로 회신드립니다.</p>
+      <ol class="csteps">
+        <li><span class="num">01</span><div><b>문의 접수</b><p>품목·수량·납품 장소를 남겨 주세요. 도면이나 샘플 사진이 있으면 더 정확합니다.</p></div></li>
+        <li><span class="num">02</span><div><b>사양 확인·견적</b><p>담당자가 사양을 확인하고 도착지 기준 단가로 견적을 드립니다.</p></div></li>
+        <li><span class="num">03</span><div><b>샘플·정기 납품</b><p>샘플 승인 후 주 단위 정기 납품으로 이어집니다.</p></div></li>
+      </ol>
     </div>
     <form class="inq rv" id="inqForm" novalidate>
       <div class="ftbl">
@@ -439,13 +607,16 @@ footer .fr{text-align:right}
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap fgrid">
     <div class="fl">
-      <b>수천</b>
-      <p><span>상호 수천</span><span class="num">사업자등록번호 778-09-03291</span><br>산업용 부자재 도매 · B2B 공급</p>
+      <a class="logo flogo" href="#top"><span class="mk"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 2.5 42.6 13.25v21.5L24 45.5 5.4 34.75v-21.5z" fill="#13294B"/><path d="M24 7.2 38.5 15.6v16.8L24 40.8 9.5 32.4V15.6z" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/><path d="M31.5 15.5H17v8.5h14v8.5H16.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter"/><rect x="13.2" y="30.7" width="5.4" height="3.6" fill="#D8571E"/><rect x="29.6" y="13.7" width="3.6" height="3.6" fill="#D8571E" opacity="0"/></svg>
+</span><span><b>수천</b><small>SUCHEON · INDUSTRIAL SUPPLY</small></span></a>
+      <p>산업용 부자재 B2B 공급<br>안전 보호구 · 물류자재 · 포장자재 · 플라스틱 성형 제품 · 공구류</p>
     </div>
-    <div class="fr"><p>문의는 견적문의 양식으로 남겨 주세요.</p><p>© 2026 수천. All rights reserved.</p></div>
+    <div class="fc"><b>바로가기</b><a href="#about">회사소개</a><a href="#products">취급품목</a><a href="#supply">공급방식</a><a href="#quality">품질관리</a><a href="#contact">견적문의</a></div>
+    <div class="fc"><b>사업자 정보</b><span>상호 수천</span><span class="num">사업자등록번호 778-09-03291</span><span>기업 간 거래 · 전자세금계산서 발행</span></div>
   </div>
+  <div class="wrap fbot"><span>© 2026 수천. All rights reserved.</span><a href="#top" class="totop">맨 위로 ↑</a></div>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -549,6 +720,36 @@ form.addEventListener('submit',function(e){
   .catch(function(j){var m=(j&&j.message)?String(j.message):'';msg.textContent='전송되지 않았습니다'+(m?' ('+m+')':'')+'. 잠시 후 다시 시도해 주세요.';msg.className='msg err'})
   .finally(function(){btn.disabled=false});
 });
+
+/* ================= v3 motion ================= */
+(function(){
+ // scroll progress + active nav + mosaic parallax
+ var prog=document.getElementById('prog'),navs=[].slice.call(document.querySelectorAll('#gnb a[href^="#"]')),secs=navs.map(function(a){return document.querySelector(a.getAttribute('href'))}),mos=document.getElementById('mosaic'),figs=mos?[].slice.call(mos.querySelectorAll('figure')):[];
+ function onS(){var h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';
+  var cur=-1;secs.forEach(function(sct,i){if(sct&&sct.getBoundingClientRect().top<innerHeight*.35)cur=i});navs.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  if(mos&&!reduce){var r=mos.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;figs.forEach(function(f){f.style.transform='translateY('+Math.max(-12,Math.min(12,c*parseFloat(f.dataset.sp)))+'px)'})}}
+ addEventListener('scroll',onS,{passive:true});onS();
+ // timeline
+ var T=[
+  {t:'문의·사양 확인',e:'INQUIRY',d:'필요한 품목과 사용 환경을 먼저 정확히 파악합니다.',l:['품목·수량·월 사용량 확인','도면·샘플·사진 접수','납품 장소·희망 일정 확인']},
+  {t:'견적·샘플',e:'QUOTATION',d:'조건에 맞는 공급처를 찾아 견적과 샘플을 제출합니다.',l:['도착지 기준 단가 제시','포장·운송 조건 명시','샘플 제작·발송']},
+  {t:'품질 승인',e:'APPROVAL',d:'고객사 기준으로 치수·재질·외관을 승인받습니다.',l:['치수·공차 확인','재질·외관 확인','승인 사양 문서화']},
+  {t:'양산·정기 납품',e:'DELIVERY',d:'승인 사양 그대로 생산해 주 단위로 현장에 납품합니다.',l:['주간 납품 계획 수립','재고·부족 수량 사전 확인','납품 실적 기록']},
+  {t:'월 마감·정산',e:'SETTLEMENT',d:'납품 실적을 기준으로 매월 투명하게 정산합니다.',l:['월말 납품 실적 마감','전자세금계산서 발행','정산 내역 공유']}];
+ var nodes=document.getElementById('tlNodes'),panel=document.getElementById('tlPanel'),fill=document.getElementById('tlFill'),truck=document.getElementById('truck'),tl=document.getElementById('tl');if(!nodes)return;
+ T.forEach(function(x,i){var b=document.createElement('button');b.className='node';b.innerHTML='<span class="c num">'+String(i+1).padStart(2,'0')+'</span><b>'+x.t+'</b><small>'+x.e+'</small>';b.onclick=function(){hold=Date.now();go(i)};nodes.appendChild(b)});
+ var cur=0,hold=0,tlVis=false;
+ function go(i){cur=i;var p=i/(T.length-1)*100;fill.style.width=p+'%';truck.style.left=p+'%';
+  [].forEach.call(nodes.children,function(n,k){n.classList.toggle('on',k===i);n.classList.toggle('done',k<i)});
+  var x=T[i];panel.innerHTML='<div class="big num fade">'+String(i+1).padStart(2,'0')+'<small>'+x.e+'</small></div><div class="fade"><h4>'+x.t+'</h4><p>'+x.d+'</p></div><ul class="fade">'+x.l.map(function(v){return '<li>'+v+'</li>'}).join('')+'</ul>'}
+ go(0);
+ new IntersectionObserver(function(e){tlVis=e[0].isIntersecting},{threshold:.3}).observe(tl);
+ setInterval(function(){if(!tlVis||reduce||Date.now()-hold<9000)return;go((cur+1)%T.length)},3200);
+ // inspection
+ var insp=document.getElementById('insp'),lis=insp?insp.querySelectorAll('.ilist li'):[],st=document.getElementById('istamp');
+ if(insp)new IntersectionObserver(function(e,o){if(!e[0].isIntersecting)return;o.disconnect();insp.classList.add('go');
+  [].forEach.call(lis,function(li,k){setTimeout(function(){li.classList.add('pass');if(k===lis.length-1){st.textContent='PASSED';st.classList.add('pass')}},1800+k*450)})},{threshold:.35}).observe(insp);
+})();
 if(!window.THREE){return}
 var T=THREE;
 function M(c,o){o=o||{};return new T.MeshStandardMaterial({color:new T.Color(c).convertSRGBToLinear(),roughness:o.r!=null?o.r:.55,metalness:o.m||0,transparent:!!o.op,opacity:o.op||1})}
